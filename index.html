@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Albion Bridge Motors demo concept: sourcing and 150-point pre-purchase inspection of UK cars, with transport, customs and registration handling to Poland, creating skilled jobs in both countries. Demo site with example data.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0b0e12">
+  <title>Albion Bridge Motors (Demo) — Inspected UK Cars, Delivered to Poland</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/img/hero-car.webp" as="image" type="image/webp">
+  <link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css?v=1">
+  <link rel="stylesheet" href="css/style.css?v=1">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+  <div class="demo-strip" role="note">
+    <span class="dot" aria-hidden="true"></span>
+    <span data-i18n="demoStrip">DEMO CONCEPT · “Albion Bridge Motors” is a placeholder brand — all vehicles, prices, scores and contact details are examples</span>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-in">
+      <a class="brand" href="#top" aria-label="Albion Bridge Motors — home">
+        <svg class="mark" viewBox="0 0 48 48" width="40" height="40" aria-hidden="true">
+          <circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-width="1.2"/>
+          <path d="M8 27 Q24 13 40 27" fill="none" stroke="currentColor" stroke-width="1.4"/>
+          <path d="M13 27 V20 M19 27 V17.5 M24 27 V16.5 M29 27 V17.5 M35 27 V20" stroke="currentColor" stroke-width="1"/>
+          <path d="M7 31 H41" stroke="currentColor" stroke-width="1.2"/>
+          <path d="M13 37 L19 30 L24 32.5 L29 30 L35 37" fill="none" stroke="var(--amber)" stroke-width="1.6" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-txt">
+          <span class="brand-name">Albion&nbsp;Bridge</span>
+          <span class="brand-sub">MOTORS · UK ⇄ PL</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="#process" data-i18n="navProcess">How it works</a>
+        <a href="#inspection" data-i18n="navInspection">Inspection</a>
+        <a href="#stock" data-i18n="navStock">Example cars</a>
+        <a href="#calculator" data-i18n="navCalc">Cost calculator</a>
+        <a href="#jobs" data-i18n="navJobs">Jobs</a>
+        <a class="nav-cta" href="#contact" data-i18n="navContact">Request a car</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang" role="group" aria-label="Language / Język">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="pl" aria-pressed="false">PL</button>
+        </div>
+        <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/img/hero-car.webp" alt="" width="1600" height="1088" fetchpriority="high" decoding="async">
+      </div>
+      <div class="wrap hero-in">
+        <p class="eyebrow reveal"><span data-i18n="heroEyebrow">UK sourcing · 150-point inspection · Poland handover</span></p>
+        <h1 id="hero-title" class="reveal" data-i18n-html="heroTitle">British cars.<br><em>Inspected</em>, guaranteed<br>in writing, delivered to Poland.</h1>
+        <p class="hero-lead reveal" data-i18n="heroLead">An independent UK mechanic checks the car before you commit. Our Poland team handles transport, customs, excise and registration. One written report, one handover.</p>
+        <div class="hero-ctas reveal">
+          <a class="btn btn-amber" href="#calculator" data-i18n="ctaCalc">Estimate landed cost</a>
+          <a class="btn btn-ghost" href="#inspection" data-i18n="ctaInspect">See how inspection works</a>
+        </div>
+        <ul class="hero-stats reveal" aria-label="Key facts">
+          <li><strong>150</strong><span data-i18n="statPoints">inspection points</span></li>
+          <li><strong>HD</strong><span data-i18n="statVideo">live video walkaround</span></li>
+          <li><strong>2</strong><span data-i18n="statTeams">country teams, one process</span></li>
+          <li><strong>EN/PL</strong><span data-i18n="statLang">support in both languages</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section process" id="process" aria-labelledby="process-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="eyebrow"><span data-i18n="processEyebrow">The two-country model</span></p>
+          <h2 id="process-title" data-i18n="processTitle">Two teams, one car, one clear journey</h2>
+          <p class="sec-lead" data-i18n="processLead">A UK-based specialist finds and inspects the car. A Poland-based team brings it home, clears it and hands you the keys — with skilled work created on both sides of the bridge.</p>
+        </div>
+
+        <div class="lanes">
+          <article class="lane lane-uk reveal">
+            <header class="lane-head">
+              <span class="flag" aria-hidden="true"><i style="background:#012169"></i><i style="background:#fff"></i><i style="background:#c8102e"></i></span>
+              <div><p class="lane-kicker" data-i18n="ukKicker">UK side</p><h3 data-i18n="ukTitle">Sourcing & inspection team</h3></div>
+            </header>
+            <ol class="steps">
+              <li><span class="n">01</span><div><h4 data-i18n="uk1t">Brief & shortlist</h4><p data-i18n="uk1d">Tell us the model, budget and must-haves. A UK sourcing buyer shortlists candidates from dealers, trade and private sellers.</p></div></li>
+              <li><span class="n">02</span><div><h4 data-i18n="uk2t">History & paperwork checks</h4><p data-i18n="uk2d">HPI-style check for outstanding finance, stolen markers and insurance write-off categories (Cat S/N), plus DVSA MOT history and V5C logbook verification.</p></div></li>
+              <li><span class="n">03</span><div><h4 data-i18n="uk3t">150-point physical inspection</h4><p data-i18n="uk3d">An independent UK mechanic inspects the car on site: paint-depth readings, ramp check, diagnostics and road test.</p></div></li>
+              <li><span class="n">04</span><div><h4 data-i18n="uk4t">Live HD video walkaround</h4><p data-i18n="uk4d">You see the car live or on unedited video, with the signed report, before any purchase decision.</p></div></li>
+            </ol>
+          </article>
+
+          <div class="bridge reveal" aria-hidden="true">
+            <svg viewBox="0 0 120 120" width="96" height="96">
+              <circle cx="60" cy="60" r="57" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 5"/>
+              <path d="M14 64 Q60 24 106 64" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M26 64V46M38 64V39M48 64V35M60 64V33M72 64V35M82 64V39M94 64V46" stroke="currentColor" stroke-width="1"/>
+              <path d="M12 74H108" stroke="currentColor" stroke-width="1.4"/>
+              <path d="M30 92 L48 80 L60 86 L72 80 L90 92" fill="none" stroke="var(--amber)" stroke-width="2" stroke-linejoin="round"/>
+              <text x="60" y="110" text-anchor="middle" class="bridge-txt">UK → PL</text>
+            </svg>
+          </div>
+
+          <article class="lane lane-pl reveal">
+            <header class="lane-head">
+              <span class="flag" aria-hidden="true"><i style="background:#fff"></i><i style="background:#dc143c"></i></span>
+              <div><p class="lane-kicker" data-i18n="plKicker">Poland side</p><h3 data-i18n="plTitle">Import, workshop & handover team</h3></div>
+            </header>
+            <ol class="steps">
+              <li><span class="n">05</span><div><h4 data-i18n="pl1t">Insured transport UK → Poland</h4><p data-i18n="pl1d">Carrier transport with photo check-in and check-out, arranged by our Poland-based logistics team.</p></div></li>
+              <li><span class="n">06</span><div><h4 data-i18n="pl2t">Customs, VAT & excise (akcyza)</h4><p data-i18n="pl2d">Import customs declaration, duty, import VAT and akcyza handled with a licensed customs agency.</p></div></li>
+              <li><span class="n">07</span><div><h4 data-i18n="pl3t">Workshop & road compliance</h4><p data-i18n="pl3d">Headlamp beam for right-hand traffic, mirrors, km/h speedometer and the Polish technical inspection (przegląd techniczny) — or RHD-to-LHD conversion where registration requires it.</p></div></li>
+              <li><span class="n">08</span><div><h4 data-i18n="pl4t">Registration & handover</h4><p data-i18n="pl4d">Registration paperwork prepared and the car handed over to you in Gdańsk or delivered across Poland.</p></div></li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSPECTION -->
+    <section class="section inspection" id="inspection" aria-labelledby="insp-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="eyebrow"><span data-i18n="inspEyebrow">Guaranteed 150-point inspection</span></p>
+          <h2 id="insp-title" data-i18n="inspTitle">Every point, written down</h2>
+          <p class="sec-lead" data-i18n="inspLead">Explore the four scorecard areas. Each car gets a signed report, a paint-depth map and a video, so you know exactly what you are buying.</p>
+        </div>
+
+        <div class="insp-grid">
+          <div class="insp-panel reveal">
+            <div class="tabs" role="tablist" aria-label="Inspection areas" id="insp-tabs"></div>
+            <div class="tab-panels" id="insp-panels"></div>
+          </div>
+
+          <figure class="insp-figure reveal">
+            <img src="assets/img/inspection-workshop.webp" alt="Mechanic inspecting a car in a workshop (stock photo)" width="1200" height="799" loading="lazy" decoding="async">
+            <div class="ring" aria-hidden="true">
+              <svg viewBox="0 0 120 120">
+                <circle cx="60" cy="60" r="52" class="ring-bg"/>
+                <circle cx="60" cy="60" r="52" class="ring-fg" id="ring-fg"/>
+              </svg>
+              <div class="ring-txt"><strong id="ring-num">150</strong><span data-i18n="ringLabel">points checked</span></div>
+            </div>
+            <figcaption data-i18n="inspCaption">Independent mechanic on the ground in the UK — stock photo for illustration.</figcaption>
+          </figure>
+        </div>
+
+        <div class="guarantee reveal" id="guarantee">
+          <div class="guarantee-head">
+            <span class="draft-badge" id="guarantee-badge">DRAFT EXAMPLE TERMS · FOR LEGAL REVIEW</span>
+            <h3 id="guarantee-title">Our Written Inspection Guarantee (Example Framework)</h3>
+          </div>
+          <div class="guarantee-cards" id="guarantee-cards"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STOCK -->
+    <section class="section stock" id="stock" aria-labelledby="stock-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="eyebrow"><span data-i18n="stockEyebrow">Example inspected listings</span></p>
+          <h2 id="stock-title" data-i18n="stockTitle">What an inspected car looks like on paper</h2>
+          <p class="sec-lead" data-i18n="stockLead">These four cars are illustrative examples only — not real stock for sale. Prices, scores and reports are sample data to show the format.</p>
+        </div>
+
+        <div class="filters" id="filters" role="group" aria-label="Filter example cars"></div>
+        <div class="cards" id="cards"></div>
+        <p class="empty-note" id="empty-note" hidden data-i18n="noResults">No example cars match this filter.</p>
+      </div>
+    </section>
+
+    <!-- CALCULATOR -->
+    <section class="section calc" id="calculator" aria-labelledby="calc-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="eyebrow"><span data-i18n="calcEyebrow">UK → Poland landed cost</span></p>
+          <h2 id="calc-title" data-i18n="calcTitle">Estimate the full landed cost</h2>
+          <p class="sec-lead" data-i18n="calcLead">Enter the UK price and pick the engine type. Duty, excise (akcyza), VAT and our example service fees are calculated live. Every fee is editable.</p>
+        </div>
+
+        <div class="calc-grid reveal">
+          <form class="calc-form" id="calc-form" novalidate>
+            <div class="field">
+              <label for="c-price" data-i18n="cPrice">UK purchase price (GBP)</label>
+              <div class="input-affix"><span>£</span><input id="c-price" type="number" inputmode="decimal" min="0" step="100" value="14500"></div>
+            </div>
+            <div class="field">
+              <label for="c-engine" data-i18n="cEngine">Engine / drivetrain</label>
+              <select id="c-engine"></select>
+            </div>
+            <div class="field">
+              <label for="c-origin" data-i18n="cOrigin">Customs duty rate</label>
+              <select id="c-origin">
+                <option value="standard" data-i18n="cOriginStd">Standard 10% (default for UK cars)</option>
+                <option value="uk" data-i18n="cOriginUk">0% — proven UK origin (confirm with customs agent)</option>
+              </select>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="c-rate" data-i18n="cRate">GBP → PLN rate</label>
+                <input id="c-rate" type="number" inputmode="decimal" min="0.01" step="0.01" value="5.30">
+              </div>
+              <div class="field">
+                <label for="c-transport" data-i18n="cTransport">Transport UK → PL (PLN)</label>
+                <input id="c-transport" type="number" inputmode="decimal" min="0" step="100" value="4200">
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="c-inspection" data-i18n="cInspection">Inspection & sourcing fee (PLN)</label>
+                <input id="c-inspection" type="number" inputmode="decimal" min="0" step="50" value="1950">
+              </div>
+              <div class="field">
+                <label for="c-workshop" data-i18n="cWorkshop">Workshop & registration (PLN)</label>
+                <input id="c-workshop" type="number" inputmode="decimal" min="0" step="50" value="2600">
+              </div>
+            </div>
+            <button class="btn btn-ghost btn-sm" type="reset" id="c-reset" data-i18n="cReset">Reset to example values</button>
+          </form>
+
+          <div class="calc-result" aria-live="polite">
+            <p class="result-kicker"><span class="example-badge" data-i18n="exampleEstimate">Example estimate</span></p>
+            <p class="result-total" id="r-total">—</p>
+            <p class="result-sub" id="r-sub"></p>
+            <dl class="breakdown" id="r-breakdown"></dl>
+            <div class="bar" id="r-bar" aria-hidden="true"></div>
+            <div class="legend" id="r-legend"></div>
+          </div>
+        </div>
+
+        <div class="disclaimer reveal">
+          <strong data-i18n="discTitle">Indicative estimate only.</strong>
+          <span data-i18n="discText">Customs value, duty preference, excise classification and VAT base depend on documents and the customs decision. All service fees shown are example placeholders. Confirm every figure with a licensed customs agent (agencja celna) before buying.</span>
+          <ul class="sources">
+            <li><a href="https://agencjacelna.uk/kalkulator-cla-i-vat-z-uk/" target="_blank" rel="noopener" data-i18n="src1">Duty & VAT calculation basis (agencjacelna.uk, Oct 2026)</a></li>
+            <li><a href="https://www.akcyzawarszawa.pl/stawki-akcyzy-na-samochody" target="_blank" rel="noopener" data-i18n="src2">2026 akcyza rates table (akcyzawarszawa.pl, Dec 2026)</a></li>
+            <li><a href="https://www.akcyzawarszawa.pl/rejestracja-anglika" target="_blank" rel="noopener" data-i18n="src3">RHD “anglik” registration & compliance (akcyzawarszawa.pl, Nov 2026)</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOBS -->
+    <section class="section jobs" id="jobs" aria-labelledby="jobs-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="eyebrow"><span data-i18n="jobsEyebrow">Creating jobs in both countries</span></p>
+          <h2 id="jobs-title" data-i18n="jobsTitle">Skilled work in the UK and in Poland</h2>
+          <p class="sec-lead" data-i18n="jobsLead">Every car we source creates real, skilled work on both sides: inspectors and buyers in the UK; import coordinators, drivers, workshop technicians and handover specialists in Poland.</p>
+        </div>
+
+        <div class="job-tracks">
+          <div class="track reveal">
+            <div class="track-head"><span class="track-tag" data-i18n="ukTeamTag">UK team</span><h3 data-i18n="ukTeamTitle">On the ground in Britain</h3></div>
+            <div class="job-list" id="jobs-uk"></div>
+          </div>
+          <div class="track reveal">
+            <div class="track-head"><span class="track-tag tag-pl" data-i18n="plTeamTag">Poland team</span><h3 data-i18n="plTeamTitle">Based in Gdańsk & across Poland</h3></div>
+            <div class="job-list" id="jobs-pl"></div>
+          </div>
+        </div>
+
+        <div class="jobs-cta reveal">
+          <p data-i18n="jobsCtaText">Inspector, mechanic, customs specialist, driver or workshop partner?</p>
+          <button class="btn btn-amber" type="button" id="open-apply" data-i18n="jobsCtaBtn">Apply / Partner with us</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-in">
+        <div class="reveal">
+          <p class="eyebrow"><span data-i18n="contactEyebrow">Start your search</span></p>
+          <h2 id="contact-title" data-i18n="contactTitle">Tell us the car you want from the UK</h2>
+          <p class="sec-lead" data-i18n="contactLead">Share the model, budget and timing. This demo form stays in your browser and does not send anything.</p>
+          <ul class="contact-facts">
+            <li><span data-i18n="cfEmail">Email</span><strong id="cf-email">[example]</strong></li>
+            <li><span data-i18n="cfUk">UK hub</span><strong id="cf-uk">[example]</strong></li>
+            <li><span data-i18n="cfPl">Poland hub</span><strong id="cf-pl">[example]</strong></li>
+          </ul>
+        </div>
+        <form class="form reveal" id="contact-form" novalidate>
+          <div class="field-row">
+            <div class="field"><label for="f-name" data-i18n="fName">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+            <div class="field"><label for="f-contact" data-i18n="fContact">Email or phone</label><input id="f-contact" name="contact" type="text" autocomplete="email" required></div>
+          </div>
+          <div class="field"><label for="f-car" data-i18n="fCar">Car / model wanted</label><input id="f-car" name="car" type="text"></div>
+          <div class="field-row">
+            <div class="field"><label for="f-budget" data-i18n="fBudget">Budget (PLN, landed)</label><input id="f-budget" name="budget" type="text" inputmode="numeric"></div>
+            <div class="field"><label for="f-lang" data-i18n="fLang">Preferred language</label><select id="f-lang" name="lang"><option value="pl">Polski</option><option value="en">English</option></select></div>
+          </div>
+          <div class="field"><label for="f-msg" data-i18n="fMsg">Anything else?</label><textarea id="f-msg" name="msg" rows="3"></textarea></div>
+          <button class="btn btn-amber" type="submit" data-i18n="fSend">Send request (demo)</button>
+          <p class="form-status" id="contact-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-in">
+      <div>
+        <p class="brand-name">Albion&nbsp;Bridge <span>MOTORS</span></p>
+        <p class="muted" data-i18n="footDemo">Placeholder brand for a demo concept. Not a registered business name claim.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#process" data-i18n="navProcess">How it works</a>
+        <a href="#inspection" data-i18n="navInspection">Inspection</a>
+        <a href="#stock" data-i18n="navStock">Example cars</a>
+        <a href="#calculator" data-i18n="navCalc">Cost calculator</a>
+        <a href="#jobs" data-i18n="navJobs">Jobs</a>
+      </nav>
+      <p class="muted small" data-i18n="footPhotos">Photography: free-licence Pexels / Unsplash stock, used for illustration only.</p>
+    </div>
+  </footer>
+
+  <!-- REPORT MODAL -->
+  <dialog class="modal" id="report-modal" aria-labelledby="report-title">
+    <div class="modal-in" id="report-body"></div>
+  </dialog>
+
+  <!-- REQUEST MODAL -->
+  <dialog class="modal" id="request-modal" aria-labelledby="request-title">
+    <div class="modal-in">
+      <button class="modal-x" type="button" data-close aria-label="Close">×</button>
+      <p class="eyebrow"><span class="example-badge" data-i18n="demoForm">Demo form</span></p>
+      <h3 id="request-title" data-i18n="reqTitle">Request a similar car</h3>
+      <p class="muted" id="request-car"></p>
+      <form class="form" id="request-form" novalidate>
+        <div class="field-row">
+          <div class="field"><label for="q-name" data-i18n="fName">Name</label><input id="q-name" type="text" required></div>
+          <div class="field"><label for="q-contact" data-i18n="fContact">Email or phone</label><input id="q-contact" type="text" required></div>
+        </div>
+        <div class="field"><label for="q-msg" data-i18n="qMsg">Notes (budget, colour, mileage)</label><textarea id="q-msg" rows="3"></textarea></div>
+        <button class="btn btn-amber" type="submit" data-i18n="fSend">Send request (demo)</button>
+        <p class="form-status" id="request-status" role="status"></p>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- APPLY MODAL -->
+  <dialog class="modal" id="apply-modal" aria-labelledby="apply-title">
+    <div class="modal-in">
+      <button class="modal-x" type="button" data-close aria-label="Close">×</button>
+      <p class="eyebrow"><span class="example-badge" data-i18n="demoForm">Demo form</span></p>
+      <h3 id="apply-title" data-i18n="applyTitle">Apply / Partner with us</h3>
+      <form class="form" id="apply-form" novalidate>
+        <div class="field-row">
+          <div class="field"><label for="a-name" data-i18n="fName">Name</label><input id="a-name" type="text" required></div>
+          <div class="field"><label for="a-contact" data-i18n="fContact">Email or phone</label><input id="a-contact" type="text" required></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="a-side" data-i18n="aSide">Team</label><select id="a-side"><option value="uk" data-i18n="ukTeamTag">UK team</option><option value="pl" data-i18n="plTeamTag">Poland team</option></select></div>
+          <div class="field"><label for="a-role" data-i18n="aRole">Role</label><select id="a-role"></select></div>
+        </div>
+        <div class="field"><label for="a-exp" data-i18n="aExp">Experience / partnership idea</label><textarea id="a-exp" rows="3"></textarea></div>
+        <button class="btn btn-amber" type="submit" data-i18n="aSend">Submit application (demo)</button>
+        <p class="form-status" id="apply-status" role="status"></p>
+      </form>
+    </div>
+  </dialog>
+
+  <script src="js/app.js?v=1" defer><\/script>
+</body>
+</html>

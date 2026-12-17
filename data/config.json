@@ -1,0 +1,62 @@
+{
+  "brand": {
+    "name": "Albion Bridge Motors",
+    "isPlaceholder": true,
+    "badgeEn": "EXAMPLE BRAND · DEMO SITE",
+    "badgePl": "PRZYKŁADOWA MARKA · STRONA DEMO",
+    "email": "hello@example-albionbridge.invalid",
+    "phoneUk": "+44 (0) 0000 000000 [Example]",
+    "phonePl": "+48 000 000 000 [Przykład]",
+    "hqUk": "Midlands & London Inspection Hub [Example]",
+    "hqPl": "Gdańsk & Tri-City Handover Workshop [Example]"
+  },
+  "calculatorDefaults": {
+    "gbpToPln": 5.3,
+    "rateAsOf": "Dec 2026 (indicative)",
+    "ukPriceGbp": 14500,
+    "transportPln": 4200,
+    "inspectionPln": 1950,
+    "workshopCompliancePln": 2600,
+    "vatRate": 0.23,
+    "standardCustomsDutyRate": 0.1,
+    "ukOriginCustomsDutyRate": 0,
+    "exciseBrackets": [
+      {
+        "id": "ice_small",
+        "rate": 0.031,
+        "labelEn": "Petrol / Diesel / LPG ≤ 2,000 cc (3.1%)",
+        "labelPl": "Benzyna / Diesel / LPG ≤ 2000 cm³ (3,1%)"
+      },
+      {
+        "id": "ice_large",
+        "rate": 0.186,
+        "labelEn": "Petrol / Diesel / LPG > 2,000 cc (18.6%)",
+        "labelPl": "Benzyna / Diesel / LPG > 2000 cm³ (18,6%)"
+      },
+      {
+        "id": "hev_small",
+        "rate": 0.0155,
+        "labelEn": "Hybrid HEV (non-plug-in) ≤ 2,000 cc (1.55%)",
+        "labelPl": "Hybryda HEV ≤ 2000 cm³ (1,55%)"
+      },
+      {
+        "id": "hev_mid",
+        "rate": 0.093,
+        "labelEn": "Hybrid HEV / PHEV 2,001–3,500 cc (9.3%)",
+        "labelPl": "Hybryda HEV / PHEV 2001–3500 cm³ (9,3%)"
+      },
+      {
+        "id": "phev_small",
+        "rate": 0,
+        "labelEn": "Plug-in Hybrid (PHEV) ≤ 2,000 cc (0% — exempt to 2029)",
+        "labelPl": "Hybryda Plug-in (PHEV) ≤ 2000 cm³ (0% — zwolnienie do 2029)"
+      },
+      {
+        "id": "ev",
+        "rate": 0,
+        "labelEn": "Full Electric (EV) / Hydrogen (0% — exempt)",
+        "labelPl": "Elektryczny (EV) / Wodorowy (0% — zwolnienie)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "totalPoints": 150,
+  "categories": [
+    {
+      "id": "engine",
+      "points": 42,
+      "code": "01",
+      "titleEn": "Engine & Drivetrain",
+      "titlePl": "Silnik i układ napędowy",
+      "summaryEn": "Cold-start acoustics, borescope & fluid integrity checks, gearbox shift quality, clutch/dual-mass flywheel wear, and underbody leak inspection on ramps.",
+      "summaryPl": "Ocena rozruchu na zimno, szczelności i płynów, płynności pracy skrzyni biegów, stanu sprzęgła/koła dwumasowego oraz oględziny podwozia na podnośniku.",
+      "checksEn": [
+        "Cold-start timing chain / belt noise & idle stability",
+        "Coolant combustion-gas test & oil-cap emulsion check",
+        "Turbo boost delivery, intercooler hoses & DPF/EGR soot values",
+        "Automatic / manual transmission engagement under load",
+        "Suspension bushings, dampers, brake disc thickness & tyres",
+        "Exhaust system corrosion & underbody structural sills"
+      ],
+      "checksPl": [
+        "Praca łańcucha/paska rozrządu na zimno i stabilność obrotów",
+        "Test CO₂ w układzie chłodzenia oraz ocena stanu oleju",
+        "Doładowanie turbiny, szczelność dolotu i poziom zapełnienia DPF/EGR",
+        "Płynność zmiany biegów pod obciążeniem (manual / automat)",
+        "Tuleje zawieszenia, amortyzatory, grubość tarcz hamulcowych i opony",
+        "Korozja układu wydechowego, progów i elementów nośnych podwozia"
+      ]
+    },
+    {
+      "id": "body",
+      "points": 38,
+      "code": "02",
+      "titleEn": "Body & Paint Depth",
+      "titlePl": "Nadwozie i pomiar lakieru",
+      "summaryEn": "Calibrated digital micrometer readings across 14 exterior panels, structural weld checks, glass date-code matching, and interior wear audit.",
+      "summaryPl": "Skalibrowany pomiar grubości lakieru na 14 elementach nadwozia, kontrola zgrzewów konstrukcyjnych, roczników szyb oraz zużycia wnętrza.",
+      "checksEn": [
+        "Micrometer paint-depth map (14 panels, steel & aluminium)",
+        "Chassis rails, strut towers & boot-floor factory seam check",
+        "Panel gap symmetry & door/bonnet hinge bolt originality",
+        "Windscreen & side-glass production code verification",
+        "Alloy wheel kerbing, buckling & tyre DOT production dates",
+        "Cabin leather, switchgear, odour & moisture/flood check"
+      ],
+      "checksPl": [
+        "Mapa grubości lakieru w mikronach (14 elementów, stal i aluminium)",
+        "Podłużnice, kielichy amortyzatorów i fabryczne zgrzewy podłogi bagażnika",
+        "Równość szczelin i oryginalność śrub mocowania drzwi oraz maski",
+        "Weryfikacja roczników i oznaczeń wszystkich szyb",
+        "Stan felg aluminiowych oraz daty produkcji opon (DOT)",
+        "Ocena tapicerki, przycisków oraz test wilgoci (wykluczenie zalania)"
+      ]
+    },
+    {
+      "id": "electronics",
+      "points": 34,
+      "code": "03",
+      "titleEn": "Electronics & Diagnostics",
+      "titlePl": "Elektronika i diagnostyka",
+      "summaryEn": "Dealer-grade OBD-II full-module fault scan, live-data sensor logging, battery state-of-health (including HV traction battery for EV/HEV), and ADAS calibration check.",
+      "summaryPl": "Pełny skan wszystkich sterowników OBD-II, logowanie parametrów w czasie rzeczywistym, test kondycji akumulatora (w tym baterii HV w EV/HEV) i systemów ADAS.",
+      "checksEn": [
+        "Full ECU / TCU / ABS / Airbag module fault-code sweep",
+        "Mileage cross-check across ECU, instrument cluster & key fob",
+        "12V battery & alternator load test (plus HV battery SoH for EV/HEV)",
+        "Infotainment, CarPlay/Android Auto, cameras & parking sensors",
+        "Climate control AC vent temperature & heated seat/wheel check",
+        "Lighting modules & Polish RHD headlamp beam-conversion assessment"
+      ],
+      "checksPl": [
+        "Pełny odczyt błędów sterowników silnika, skrzyni, ABS i poduszek",
+        "Weryfikacja przebiegu w sterownikach, liczniku i kluczyku",
+        "Test obciążeniowy akumulatora 12V (oraz SoH baterii HV w EV/HEV)",
+        "Sprawdzenie multimediów, kamer 360°, czujników parkowania i audio",
+        "Pomiar wydajności klimatyzacji i podgrzewania foteli/kierownicy",
+        "Weryfikacja reflektorów i ocena dostosowania wiązki do ruchu w PL"
+      ]
+    },
+    {
+      "id": "road_docs",
+      "points": 36,
+      "code": "04",
+      "titleEn": "Road Test & UK History Docs",
+      "titlePl": "Jazda próbna i historia UK",
+      "summaryEn": "20-minute mixed-speed UK road test, live HD video walkaround for the buyer, plus full UK V5C, DVSA MOT history, HPI finance, stolen, and Cat S/N write-off verification.",
+      "summaryPl": "20-minutowa jazda próbna w zróżnicowanych warunkach, relacja wideo HD dla kupującego oraz pełna weryfikacja V5C, historii MOT, HPI (zastawy, kradzież, szkody Cat S/N).",
+      "checksEn": [
+        "HPI clear check: outstanding finance, stolen register & Cat S/N",
+        "Full DVSA MOT mileage progression & advisory history audit",
+        "V5C logbook VIN match, keeper count & UK export readiness",
+        "Service book, main-dealer digital history & spare key check",
+        "Urban & dual-carriageway road test: steering, braking & NVH",
+        "Unedited HD video walkaround & timestamped photo dossier"
+      ],
+      "checksPl": [
+        "Raport HPI: brak zastawu finansowego, kradzieży i szkód Cat S/N",
+        "Pełna analiza historii przeglądów DVSA MOT i ciągłości przebiegu",
+        "Zgodność VIN z dowodem V5C, liczba właścicieli i dokumenty eksportowe",
+        "Książka serwisowa, historia ASO oraz komplet kluczyków",
+        "Jazda próbna w mieście i na trasie: układ kierowniczy, hamulce, wyciszenie",
+        "Niemontowane wideo HD z oględzin i dokumentacja zdjęciowa z datą"
+      ]
+    }
+  ],
+  "guaranteeDraft": {
+    "badgeEn": "DRAFT EXAMPLE TERMS · FOR LEGAL REVIEW",
+    "badgePl": "PRZYKŁADOWE WARUNKI · DO WERYFIKACJI PRAWNEJ",
+    "titleEn": "Our Written Inspection Guarantee (Example Framework)",
+    "titlePl": "Pisemna Gwarancja Inspekcji (Przykładowy Model)",
+    "pointsEn": [
+      {
+        "title": "Report Accuracy Pledge",
+        "text": "Every vehicle is inspected in person by a vetted UK mechanic before you commit. If a verified structural or major mechanical defect missed on our signed report surfaces at Polish handover, we cover remediation up to the agreed contract cap [example term]."
+      },
+      {
+        "title": "Walk-Away Protection",
+        "text": "If the UK inspection uncovers hidden accident repair, clocked mileage, or undeclared finance, you never buy the car — you only pay the inspection fee and we source the next candidate."
+      },
+      {
+        "title": "Full Paper Trail",
+        "text": "You receive the signed 150-point PDF, paint-depth readings, OBD-II scan log, HPI & MOT history, and unedited HD walkaround before funds transfer."
+      }
+    ],
+    "pointsPl": [
+      {
+        "title": "Gwarancja rzetelności raportu",
+        "text": "Każde auto sprawdza osobiście zweryfikowany mechanik w UK przed zakupem. Jeśli przy odbiorze w Polsce wyjdzie na jaw istotna wada konstrukcyjna lub mechaniczna pominięta w podpisanym raporcie, pokrywamy naprawę do limitu umowy [zapis przykładowy]."
+      },
+      {
+        "title": "Ochrona przed złym zakupem",
+        "text": "Gdy inspekcja w UK ujawni ukrytą szkodę, cofnięty przebieg lub zastaw finansowy, nie kupujesz auta — płacisz wyłącznie za inspekcję, a my szukamy kolejnego egzemplarza."
+      },
+      {
+        "title": "Pełna dokumentacja",
+        "text": "Przed przelewem otrzymujesz podpisany raport 150 punktów, odczyty lakieru, skan OBD-II, raport HPI/MOT oraz niemontowane wideo HD."
+      }
+    ]
+  }
+}

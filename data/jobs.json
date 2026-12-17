@@ -1,0 +1,111 @@
+{
+  "ukTeam": [
+    {
+      "id": "uk-inspector",
+      "titleEn": "Independent Vehicle Inspector (150-Point)",
+      "titlePl": "Niezależny Inspektor Pojazdów (150 pkt)",
+      "regionEn": "London · Midlands · North-West · Scotland",
+      "regionPl": "Londyn · Midlands · Północny Zachód · Szkocja",
+      "typeEn": "Per-inspection fee or Full-time",
+      "typePl": "Rozliczenie za inspekcję lub etat",
+      "descEn": "Carry out on-site mechanical, paint-depth, OBD-II, and road-test audits at UK dealers and private sellers, plus film unedited HD walkarounds for Polish buyers.",
+      "descPl": "Wykonywanie na miejscu oględzin mechanicznych, pomiaru lakieru, diagnostyki OBD-II i jazd próbnych u sprzedawców w UK oraz nagrywanie wideo HD dla klientów z Polski.",
+      "reqsEn": [
+        "IMI Level 3+ or proven master-tech experience",
+        "Own calibrated paint meter & dealer-grade OBD scanner",
+        "Clean UK driving licence & trade-plate insurance"
+      ],
+      "reqsPl": [
+        "Kwalifikacje IMI Level 3+ lub doświadczenie mechanika",
+        "Własny miernik lakieru i zaawansowany skaner OBD-II",
+        "Prawo jazdy UK oraz ubezpieczenie jazd próbnych"
+      ]
+    },
+    {
+      "id": "uk-sourcing",
+      "titleEn": "UK Automotive Sourcing Buyer",
+      "titlePl": "Specjalista ds. Pozyskiwania Aut (UK)",
+      "regionEn": "Remote UK + Regional Auction Hubs",
+      "regionPl": "Zdalnie w UK + lokalne domy aukcyjne",
+      "typeEn": "Base + Per-vehicle commission",
+      "typePl": "Podstawa + prowizja od pojazdu",
+      "descEn": "Track down clean, single-owner UK main-dealer trade-ins and enthusiast stock, pre-screen V5C/MOT/HPI records, and negotiate transparent net prices.",
+      "descPl": "Wyszukiwanie pewnych aut z brytyjskich salonów i rąk prywatnych, wstępna weryfikacja V5C/MOT/HPI oraz negocjacja cen zakupu.",
+      "reqsEn": [
+        "Background in UK motor trade or fleet remarketing",
+        "Sharp eye for spec, service history & market value",
+        "Bilingual EN/PL a strong plus (not mandatory)"
+      ],
+      "reqsPl": [
+        "Doświadczenie w brytyjskiej branży motoryzacyjnej",
+        "Znajomość rynku aut używanych, wyposażenia i wycen",
+        "Dwujęzyczność EN/PL mile widziana (niewymagana)"
+      ]
+    }
+  ],
+  "plTeam": [
+    {
+      "id": "pl-customs",
+      "titleEn": "Import & Customs Coordinator (UK–PL)",
+      "titlePl": "Koordynator Importu i Odpraw Celnych (UK–PL)",
+      "regionEn": "Gdańsk / Tri-City (Hybrid)",
+      "regionPl": "Gdańsk / Trójmiasto (Hybrydowo)",
+      "typeEn": "Full-time or B2B",
+      "typePl": "Etat lub B2B",
+      "descEn": "Coordinate T1 transit paperwork, customs agency filings (cło & VAT), AKC-US excise declarations, sworn translations, and Wydział Komunikacji registration packs.",
+      "descPl": "Koordynacja tranzytu T1, współpracy z agencją celną (cło i VAT), deklaracji akcyzowych AKC-US, tłumaczeń przysięgłych i przygotowania rejestracji.",
+      "reqsEn": [
+        "Experience with post-Brexit UK or non-EU vehicle imports",
+        "Familiarity with PUESC, AKC-US & Polish registration law",
+        "Fluent Polish and working English"
+      ],
+      "reqsPl": [
+        "Doświadczenie w imporcie aut spoza UE / po Brexicie",
+        "Znajomość PUESC, AKC-US i procedur rejestracyjnych",
+        "Biegły język polski i komunikatywny angielski"
+      ]
+    },
+    {
+      "id": "pl-workshop",
+      "titleEn": "Compliance & Conversion Workshop Technician",
+      "titlePl": "Mechanik ds. Dostosowania i Przeglądów (RHD/LHD)",
+      "regionEn": "Gdańsk Partner Workshop",
+      "regionPl": "Warsztat Partnerski · Gdańsk",
+      "typeEn": "Full-time / Partner Bay",
+      "typePl": "Etat / Współpraca warsztatowa",
+      "descEn": "Prepare landed UK vehicles for Polish roads: EU right-hand-traffic headlamps, mirrors, km/h cluster coding, pre-handover servicing, and optional RHD-to-LHD conversion.",
+      "descPl": "Przygotowanie aut z UK do polskich dróg: reflektory EU, lusterka, kodowanie liczników km/h, serwis startowy oraz opcjonalne przekładki RHD–LHD.",
+      "reqsEn": [
+        "Automotive diagnostics & electrical coding skills",
+        "Knowledge of Polish SKP technical-inspection requirements",
+        "Detail-oriented finish for client handover"
+      ],
+      "reqsPl": [
+        "Umiejętność diagnostyki i kodowania elektroniki",
+        "Znajomość wymogów polskich stacji kontroli pojazdów (SKP)",
+        "Dokładność i wysoka kultura techniczna"
+      ]
+    },
+    {
+      "id": "pl-transport",
+      "titleEn": "Enclosed & Multi-Car Transport Driver (UK ↔ PL)",
+      "titlePl": "Kierowca Lawety / Transportu Zamkniętego (UK ↔ PL)",
+      "regionEn": "UK – Dover/Calais – Gdańsk Corridor",
+      "regionPl": "Korytarz UK – Dover/Calais – Gdańsk",
+      "typeEn": "Contract / Fleet Partner",
+      "typePl": "Kontrakt / Partner Flotowy",
+      "descEn": "Operate insured single-car enclosed trailers or multi-car transporters between UK inspection hubs and our Gdańsk handover centre with photo check-in/out.",
+      "descPl": "Realizacja ubezpieczonych przewozów aut lawetą otwartą lub zamkniętą na trasie UK–Gdańsk z protokołem fotograficznym załadunku i rozładunku.",
+      "reqsEn": [
+        "C+E licence & international CMR / OCP carrier insurance",
+        "Experience with Eurotunnel / ferry crossings & T1 stops",
+        "Careful handling of low-clearance & luxury vehicles"
+      ],
+      "reqsPl": [
+        "Prawo jazdy C+E i międzynarodowe ubezpieczenie OCP/CMR",
+        "Doświadczenie w trasach UK–PL oraz procedurach T1",
+        "Ostrożność przy załadunku aut niskich i premium"
+      ]
+    }
+  ]
+}
