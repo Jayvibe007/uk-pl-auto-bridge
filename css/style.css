@@ -363,3 +363,9 @@ select option{background:#11161d;color:#ece6da}
   .rep-grid{grid-template-columns:1fr}
   .jobs-cta .btn{width:100%}
 }
+
+/* West Africa pivot additions */
+.lane-wa::before{background:linear-gradient(90deg,#008751 0%,#008751 33%,#fff 33%,#fff 66%,#008751 66%)}
+.flag-v{flex-direction:row}
+.track-tag.tag-wa{background:rgba(0,135,81,.18);color:#8be0b8}
+.rule-note{font-size:.82rem;line-height:1.45;color:#4a473f;background:#eae4d6;border-left:3px solid #8a6526;padding:10px 12px;border-radius:8px;margin-bottom:16px}

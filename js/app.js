@@ -1,143 +1,145 @@
-/* Albion Bridge Motors demo — vanilla JS, no dependencies. */
+/* Albion Bridge Motors (UK -> Nigeria & West Africa) demo — vanilla JS, no dependencies. */
 (() => {
   "use strict";
 
   const I18N = {
     en: {
       skip: "Skip to content",
+      brandSub: "MOTORS · UK ⇄ WEST AFRICA",
       demoStrip: "DEMO CONCEPT · “Albion Bridge Motors” is a placeholder brand — all vehicles, prices, scores and contact details are examples",
       navProcess: "How it works", navInspection: "Inspection", navStock: "Example cars", navCalc: "Cost calculator", navJobs: "Jobs", navContact: "Request a car",
-      heroEyebrow: "UK sourcing · 150-point inspection · Poland handover",
-      heroTitle: "British cars.<br><em>Inspected</em>, guaranteed<br>in writing, delivered to Poland.",
-      heroLead: "An independent UK mechanic checks the car before you commit. Our Poland team handles transport, customs, excise and registration. One written report, one handover.",
+      heroEyebrow: "UK LHD sourcing · 150-point inspection · Lagos, Tema & Cotonou handover",
+      heroTitle: "UK-sourced LHD cars.<br><em>Inspected</em>, guaranteed<br>in writing, shipped to West Africa.",
+      heroLead: "An independent UK mechanic checks the car — including Left-Hand Drive and destination age-limit compliance — before you pay. Our West Africa clearing & delivery partners bring it safely from Tilbury or Southampton to Lagos, Tema, Cotonou, or Dakar.",
       ctaCalc: "Estimate landed cost", ctaInspect: "See how inspection works",
-      statPoints: "inspection points", statVideo: "live video walkaround", statTeams: "country teams, one process", statLang: "support in both languages",
-      processEyebrow: "The two-country model", processTitle: "Two teams, one car, one clear journey",
-      processLead: "A UK-based specialist finds and inspects the car. A Poland-based team brings it home, clears it and hands you the keys — with skilled work created on both sides of the bridge.",
-      ukKicker: "UK side", ukTitle: "Sourcing & inspection team",
-      uk1t: "Brief & shortlist", uk1d: "Tell us the model, budget and must-haves. A UK sourcing buyer shortlists candidates from dealers, trade and private sellers.",
-      uk2t: "History & paperwork checks", uk2d: "HPI-style check for outstanding finance, stolen markers and insurance write-off categories (Cat S/N), plus DVSA MOT history and V5C logbook verification.",
-      uk3t: "150-point physical inspection", uk3d: "An independent UK mechanic inspects the car on site: paint-depth readings, ramp check, diagnostics and road test.",
-      uk4t: "Live HD video walkaround", uk4d: "You see the car live or on unedited video, with the signed report, before any purchase decision.",
-      plKicker: "Poland side", plTitle: "Import, workshop & handover team",
-      pl1t: "Insured transport UK → Poland", pl1d: "Carrier transport with photo check-in and check-out, arranged by our Poland-based logistics team.",
-      pl2t: "Customs, VAT & excise (akcyza)", pl2d: "Import customs declaration, duty, import VAT and akcyza handled with a licensed customs agency.",
-      pl3t: "Workshop & road compliance", pl3d: "Headlamp beam for right-hand traffic, mirrors, km/h speedometer and the Polish technical inspection (przegląd techniczny) — or RHD-to-LHD conversion where registration requires it.",
-      pl4t: "Registration & handover", pl4d: "Registration paperwork prepared and the car handed over to you in Gdańsk or delivered across Poland.",
-      inspEyebrow: "Guaranteed 150-point inspection", inspTitle: "Every point, written down",
-      inspLead: "Explore the four scorecard areas. Each car gets a signed report, a paint-depth map and a video, so you know exactly what you are buying.",
+      statPoints: "inspection points", statVideo: "port-compliant stock only", statTeams: "regional teams, one bridge", statLang: "support across West Africa",
+      processEyebrow: "The two-region model", processTitle: "Two teams, one car, zero port surprises",
+      processLead: "A UK-based specialist finds, verifies LHD & age compliance, and inspects the car on site. A West Africa team clears it through customs and hands you the keys — creating skilled jobs in both regions.",
+      ukKicker: "United Kingdom side", ukTitle: "Sourcing, inspection & port export",
+      uk1t: "Brief & LHD-compliant shortlist", uk1d: "Tell us the model, destination port and budget. Our UK sourcing buyers shortlist verified Left-Hand Drive (LHD) export stock within Nigeria (12-yr) or Ghana (15-yr) age limits.",
+      uk2t: "HPI, VIN & export eligibility check", uk2d: "Full check for outstanding UK finance, stolen markers, Cat S/N write-offs, MOT mileage continuity, and V5C / export paperwork before anyone travels.",
+      uk3t: "150-point physical inspection", uk3d: "An independent UK mechanic checks engine, cooling & AC performance, paint depth in microns, OBD-II diagnostics, and road behaviour.",
+      uk4t: "Live HD video & UK port drop-off", uk4d: "You review the unedited HD video and signed report before committing. Approved cars are delivered to Tilbury, Southampton, or Sheerness for RoRo or container sailing.",
+      waKicker: "Nigeria & West Africa side", waTitle: "Clearing, secured haulage & handover",
+      wa1t: "Tracked sea freight (RoRo or Container)", wa1d: "Insured ocean transit from UK ports to Lagos (Tin Can Island / PTML), Tema (Ghana), Cotonou (Benin), or Dakar (Senegal) with Bill of Lading tracking.",
+      wa2t: "Licensed customs clearing", wa2d: "Vetted local clearing agents handle NCS / GRA / WAEMU customs duty, NAC levy, VAT, and terminal release with official receipts — no hidden demurrage.",
+      wa3t: "Arrival audit & pre-delivery check", wa3d: "Our partner workshop verifies arrival condition against the UK 150-point dossier, checks battery, fluids, tyres and AC, and prepares local registration papers.",
+      wa4t: "Secured city delivery & handover", wa4d: "Flatbed delivery to Lagos, Abuja, Port Harcourt, Accra, Cotonou, or regional cities — with key handover to you or your family.",
+      inspEyebrow: "Guaranteed 150-point inspection", inspTitle: "Every point, written down before it sails",
+      inspLead: "Explore the four scorecard areas. Each car receives a signed report, paint-depth map, AC & cooling audit, LHD/age verification, and unedited HD video before leaving the UK.",
       ringLabel: "points checked", ptsLabel: "points",
       inspCaption: "Independent mechanic on the ground in the UK — stock photo for illustration.",
-      stockEyebrow: "Example inspected listings", stockTitle: "What an inspected car looks like on paper",
-      stockLead: "These four cars are illustrative examples only — not real stock for sale. Prices, scores and reports are sample data to show the format.",
-      fAll: "All examples", fBudget: "Example landed under 150k PLN", noResults: "No example cars match this filter.",
-      exampleBadge: "Example listing", ukPrice: "Example UK price", landed: "Est. landed in Poland",
+      stockEyebrow: "Example inspected LHD listings", stockTitle: "What an export-ready car looks like on paper",
+      stockLead: "These four Left-Hand Drive (LHD) export candidates are illustrative examples only — not real stock for sale. Prices, scores and reports show the inspection format.",
+      fAll: "All examples", fBudget: "Under £25,000 UK price", noResults: "No example cars match this filter.",
+      exampleBadge: "Example LHD listing", ukPrice: "Example UK price", landed: "Est. landed ({port})",
       viewReport: "View sample inspection report", requestSimilar: "Request a similar car", miles: "mi",
-      calcEyebrow: "UK → Poland landed cost", calcTitle: "Estimate the full landed cost",
-      calcLead: "Enter the UK price and pick the engine type. Duty, excise (akcyza), VAT and our example service fees are calculated live. Every fee is editable.",
-      cPrice: "UK purchase price (GBP)", cEngine: "Engine / drivetrain", cOrigin: "Customs duty rate",
-      cOriginStd: "Standard 10% (default for UK cars)", cOriginUk: "0% — proven UK origin (confirm with customs agent)",
-      cRate: "GBP → PLN rate", cTransport: "Transport UK → PL (PLN)", cInspection: "Inspection & sourcing fee (PLN)", cWorkshop: "Workshop & registration (PLN)",
-      cReset: "Reset to example values", exampleEstimate: "Example estimate",
-      rSub: "≈ {gbp} at {rate} PLN per £ · incl. all estimated import taxes and example service fees",
-      bCar: "Car price in PLN", bTransport: "Transport (estimate)", bCustomsValue: "Customs value (car + transport)",
-      bDuty: "Customs duty ({pct})", bExcise: "Excise / akcyza ({pct})", bVat: "Import VAT (23%)", bInspection: "Inspection & sourcing fee (example)", bWorkshop: "Workshop & registration (example)", bTotal: "Estimated landed total",
-      lCar: "Car", lTransport: "Transport", lTax: "Duty + akcyza + VAT", lFees: "Service fees",
+      calcEyebrow: "UK → West Africa landed cost", calcTitle: "Estimate the full landed cost to your port",
+      calcLead: "Pick Nigeria (Lagos), Ghana (Tema), or Benin (Cotonou), choose RoRo or Container shipping, and adjust any rate or fee live.",
+      cDest: "Destination country & port", cPrice: "UK purchase price (GBP)", cShip: "Shipping method (Tilbury / Southampton)",
+      cRate: "FX rate (GBP → {cur})", cFreight: "Sea freight + UK export (GBP)", cInspection: "UK 150-pt inspection & sourcing (GBP)",
+      cClearing: "Port clearing & delivery ({cur})", cReset: "Reset to port defaults", exampleEstimate: "Example estimate",
+      rSub: "≈ {gbp} car + shipping · at {rate} {cur} per £ · incl. estimated customs & port clearing",
+      bCar: "Car price ({cur})", bFreight: "Sea freight & UK export ({cur})", bCif: "CIF customs value (car + freight)",
+      bDuty: "Import duty ({pct})", bLevy: "{name}", bVat: "Import VAT ({pct})",
+      bInspection: "UK 150-pt inspection & sourcing (example)", bClearing: "Port clearing & delivery (example)", bTotal: "Estimated landed total",
+      lCar: "Car", lShip: "Freight", lTax: "Customs + levies + VAT", lFees: "Inspection & clearing",
       discTitle: "Indicative estimate only.",
-      discText: "Customs value, duty preference, excise classification and VAT base depend on documents and the customs decision. All service fees shown are example placeholders. Confirm every figure with a licensed customs agent (agencja celna) before buying.",
-      src1: "Duty & VAT calculation basis (agencjacelna.uk, Oct 2026)", src2: "2026 akcyza rates table (akcyzawarszawa.pl, Dec 2026)", src3: "RHD “anglik” registration & compliance (akcyzawarszawa.pl, Nov 2026)",
-      jobsEyebrow: "Creating jobs in both countries", jobsTitle: "Skilled work in the UK and in Poland",
-      jobsLead: "Every car we source creates real, skilled work on both sides: inspectors and buyers in the UK; import coordinators, drivers, workshop technicians and handover specialists in Poland.",
-      ukTeamTag: "UK team", ukTeamTitle: "On the ground in Britain", plTeamTag: "Poland team", plTeamTitle: "Based in Gdańsk & across Poland",
-      jobsCtaText: "Inspector, mechanic, customs specialist, driver or workshop partner?", jobsCtaBtn: "Apply / Partner with us",
-      contactEyebrow: "Start your search", contactTitle: "Tell us the car you want from the UK",
-      contactLead: "Share the model, budget and timing. This demo form stays in your browser and does not send anything.",
-      cfEmail: "Email", cfUk: "UK hub", cfPl: "Poland hub",
-      fName: "Name", fContact: "Email or phone", fCar: "Car / model wanted", fBudgetField: "Budget (PLN, landed)", fLang: "Preferred language", fMsg: "Anything else?",
+      discText: "Final customs valuation, exchange rate, duty, NAC/regional levies, and port terminal charges are set by Nigeria Customs Service (NCS), Ghana Revenue Authority (GRA), or destination customs authorities. Confirm every figure and vehicle age/LHD eligibility with a licensed clearing agent before buying.",
+      src1: "Nigeria 2026 used-car duty & 5% NAC levy (Nov 2026)", src2: "Ghana 15-year used-car import rules (Oct/Nov 2026)", src3: "UK–Lagos RoRo shipping & NCS summary (Dec 2026)",
+      jobsEyebrow: "Creating jobs in both regions", jobsTitle: "Skilled work in the UK and across West Africa",
+      jobsLead: "Every car we export creates real, skilled employment on both sides: inspectors, LHD buyers and port coordinators in the UK; licensed clearing agents, flatbed drivers, mechanics and client reps in Nigeria, Ghana, Benin & Senegal.",
+      ukTeamTag: "UK team", ukTeamTitle: "On the ground in Britain", waTeamTag: "West Africa team", waTeamTitle: "Lagos · Tema · Cotonou · Dakar",
+      jobsCtaText: "UK inspector, licensed clearing agent, flatbed transport partner, or local workshop?", jobsCtaBtn: "Apply / Partner with us",
+      contactEyebrow: "Start your search", contactTitle: "Tell us the car you want shipped from the UK",
+      contactLead: "Share the model, destination port and budget. This demo form stays in your browser and does not send anything.",
+      cfEmail: "Email", cfUk: "UK hub", cfWa: "West Africa hubs",
+      fName: "Name", fContact: "Email, phone or WhatsApp", fCar: "Car / model wanted (LHD)", fBudgetField: "Budget (GBP or local, landed)", fPort: "Destination port", fMsg: "Anything else?",
       fSend: "Send request (demo)", aSend: "Submit application (demo)",
       demoOk: "Demo only — nothing was sent or stored. Connect a real form endpoint before launch.",
-      formErr: "Please fill in your name and a contact (email or phone).",
+      formErr: "Please fill in your name and a contact (email, phone or WhatsApp).",
       footDemo: "Placeholder brand for a demo concept. Not a registered business name claim.",
       footPhotos: "Photography: free-licence Pexels / Unsplash stock, used for illustration only.",
-      demoForm: "Demo form", reqTitle: "Request a similar car", qMsg: "Notes (budget, colour, mileage)",
-      applyTitle: "Apply / Partner with us", aSide: "Team", aRole: "Role", aExp: "Experience / partnership idea",
-      repTitle: "Sample inspection report", repExample: "Example scorecard", repMicron: "µm",
-      repInspector: "Inspector", repHpi: "HPI-style check", repObd: "Diagnostics", repTyres: "Tyres", repNotes: "Inspector notes",
+      demoForm: "Demo form", reqTitle: "Request a similar car", qMsg: "Notes (destination port, budget, colour)",
+      applyTitle: "Apply / Partner with us", aSide: "Region", aRole: "Role", aExp: "Experience / clearing licence / partnership idea",
+      repTitle: "Sample inspection report", repExample: "Example scorecard",
+      repInspector: "Inspector", repHpi: "HPI & LHD check", repObd: "Diagnostics & AC", repTyres: "Tyres", repNotes: "Inspector notes",
       paintTitle: "Paint-depth map (example readings, µm)",
       pHood: "Bonnet", pRoof: "Roof", pTrunk: "Boot", pFlF: "L front wing", pFlD: "L front door", pRlD: "L rear door", pRlQ: "L rear quarter",
       pFrF: "R front wing", pFrD: "R front door", pRrD: "R rear door", pRrQ: "R rear quarter",
       lgOk: "Factory range", lgFilm: "Protective film / thicker finish", lgRespray: "Repainted panel",
       repFoot: "Sample report for demonstration only. Not a real vehicle inspection.",
       close: "Close",
-      docTitle: "Albion Bridge Motors (Demo) — Inspected UK Cars, Delivered to Poland"
+      docTitle: "Albion Bridge Motors (Demo) — Inspected UK Export Cars, Delivered to Nigeria & West Africa"
     },
-    pl: {
-      skip: "Przejdź do treści",
-      demoStrip: "KONCEPCJA DEMO · „Albion Bridge Motors” to nazwa zastępcza — wszystkie auta, ceny, oceny i dane kontaktowe są przykładowe",
-      navProcess: "Jak to działa", navInspection: "Inspekcja", navStock: "Przykładowe auta", navCalc: "Kalkulator kosztów", navJobs: "Praca", navContact: "Zamów auto",
-      heroEyebrow: "Zakup w UK · inspekcja 150 punktów · odbiór w Polsce",
-      heroTitle: "Brytyjskie auta.<br><em>Sprawdzone</em>, z pisemną<br>gwarancją, dostarczone do Polski.",
-      heroLead: "Niezależny mechanik w UK sprawdza auto, zanim się zdecydujesz. Nasz zespół w Polsce zajmuje się transportem, cłem, akcyzą i rejestracją. Jeden pisemny raport, jeden odbiór.",
-      ctaCalc: "Oszacuj koszt sprowadzenia", ctaInspect: "Zobacz, jak działa inspekcja",
-      statPoints: "punktów inspekcji", statVideo: "wideorelacja HD na żywo", statTeams: "zespoły w dwóch krajach, jeden proces", statLang: "obsługa po polsku i angielsku",
-      processEyebrow: "Model dwóch krajów", processTitle: "Dwa zespoły, jedno auto, jedna przejrzysta droga",
-      processLead: "Specjalista w UK znajduje i sprawdza auto. Zespół w Polsce sprowadza je, odprawia i przekazuje Ci kluczyki — tworząc fachową pracę po obu stronach mostu.",
-      ukKicker: "Strona UK", ukTitle: "Zespół zakupów i inspekcji",
-      uk1t: "Brief i wstępna selekcja", uk1d: "Podaj model, budżet i wymagania. Kupiec w UK wybiera kandydatów z salonów, handlu i od sprzedawców prywatnych.",
-      uk2t: "Weryfikacja historii i dokumentów", uk2d: "Kontrola typu HPI: zastaw finansowy, kradzież i szkody całkowite (Cat S/N), a także historia przeglądów DVSA MOT i weryfikacja dowodu V5C.",
-      uk3t: "Fizyczna inspekcja 150 punktów", uk3d: "Niezależny mechanik w UK sprawdza auto na miejscu: pomiar lakieru, oględziny na podnośniku, diagnostyka i jazda próbna.",
-      uk4t: "Wideorelacja HD na żywo", uk4d: "Widzisz auto na żywo lub na niemontowanym wideo, razem z podpisanym raportem, zanim podejmiesz decyzję o zakupie.",
-      plKicker: "Strona polska", plTitle: "Zespół importu, warsztatu i odbioru",
-      pl1t: "Ubezpieczony transport UK → Polska", pl1d: "Transport lawetą z fotoprotokołem załadunku i rozładunku, organizowany przez nasz zespół logistyczny w Polsce.",
-      pl2t: "Cło, VAT i akcyza", pl2d: "Zgłoszenie celne importowe, cło, VAT importowy i akcyza rozliczane we współpracy z licencjonowaną agencją celną.",
-      pl3t: "Warsztat i dostosowanie do przepisów", pl3d: "Światła do ruchu prawostronnego, lusterka, licznik w km/h i polskie badanie techniczne (przegląd) — lub przekładka RHD na LHD, jeśli wymaga tego rejestracja.",
-      pl4t: "Rejestracja i odbiór", pl4d: "Przygotowujemy dokumenty do rejestracji i przekazujemy auto w Gdańsku lub dostarczamy w dowolne miejsce w Polsce.",
-      inspEyebrow: "Gwarantowana inspekcja 150 punktów", inspTitle: "Każdy punkt na piśmie",
-      inspLead: "Poznaj cztery obszary karty oceny. Każde auto otrzymuje podpisany raport, mapę grubości lakieru i wideo, więc dokładnie wiesz, co kupujesz.",
-      ringLabel: "sprawdzanych punktów", ptsLabel: "punktów",
-      inspCaption: "Niezależny mechanik na miejscu w UK — zdjęcie stockowe, ilustracyjne.",
-      stockEyebrow: "Przykładowe sprawdzone oferty", stockTitle: "Jak wygląda sprawdzone auto na papierze",
-      stockLead: "Te cztery auta to wyłącznie przykłady ilustracyjne — nie są to prawdziwe auta na sprzedaż. Ceny, oceny i raporty to dane przykładowe pokazujące format.",
-      fAll: "Wszystkie przykłady", fBudget: "Przykładowy koszt poniżej 150 tys. zł", noResults: "Brak przykładowych aut dla tego filtra.",
-      exampleBadge: "Oferta przykładowa", ukPrice: "Przykładowa cena w UK", landed: "Szac. koszt w Polsce",
-      viewReport: "Zobacz przykładowy raport", requestSimilar: "Zapytaj o podobne auto", miles: "mil",
-      calcEyebrow: "Koszt sprowadzenia UK → Polska", calcTitle: "Oszacuj pełny koszt sprowadzenia",
-      calcLead: "Wpisz cenę w UK i wybierz rodzaj napędu. Cło, akcyza, VAT i przykładowe opłaty serwisowe liczą się na bieżąco. Każdą opłatę możesz zmienić.",
-      cPrice: "Cena zakupu w UK (GBP)", cEngine: "Silnik / napęd", cOrigin: "Stawka cła",
-      cOriginStd: "Standardowo 10% (domyślnie dla aut z UK)", cOriginUk: "0% — udowodnione pochodzenie UK (potwierdź z agencją celną)",
-      cRate: "Kurs GBP → PLN", cTransport: "Transport UK → PL (PLN)", cInspection: "Opłata za inspekcję i zakup (PLN)", cWorkshop: "Warsztat i rejestracja (PLN)",
-      cReset: "Przywróć wartości przykładowe", exampleEstimate: "Szacunek przykładowy",
-      rSub: "≈ {gbp} przy kursie {rate} PLN za £ · łącznie z szacowanymi podatkami importowymi i przykładowymi opłatami",
-      bCar: "Cena auta w PLN", bTransport: "Transport (szacunek)", bCustomsValue: "Wartość celna (auto + transport)",
-      bDuty: "Cło ({pct})", bExcise: "Akcyza ({pct})", bVat: "VAT importowy (23%)", bInspection: "Opłata za inspekcję i zakup (przykład)", bWorkshop: "Warsztat i rejestracja (przykład)", bTotal: "Szacowany koszt całkowity",
-      lCar: "Auto", lTransport: "Transport", lTax: "Cło + akcyza + VAT", lFees: "Opłaty serwisowe",
-      discTitle: "Wyłącznie szacunek orientacyjny.",
-      discText: "Wartość celna, preferencja celna, klasyfikacja akcyzowa i podstawa VAT zależą od dokumentów i decyzji organu celnego. Wszystkie opłaty serwisowe to przykładowe wartości zastępcze. Potwierdź każdą kwotę z licencjonowaną agencją celną przed zakupem.",
-      src1: "Zasady liczenia cła i VAT (agencjacelna.uk, paź 2026)", src2: "Tabela stawek akcyzy 2026 (akcyzawarszawa.pl, gru 2026)", src3: "Rejestracja i dostosowanie „anglika” (akcyzawarszawa.pl, lis 2026)",
-      jobsEyebrow: "Tworzymy miejsca pracy w obu krajach", jobsTitle: "Fachowa praca w UK i w Polsce",
-      jobsLead: "Każde sprowadzone auto tworzy realną, fachową pracę po obu stronach: inspektorzy i kupcy w UK; koordynatorzy importu, kierowcy, mechanicy i specjaliści ds. odbioru w Polsce.",
-      ukTeamTag: "Zespół UK", ukTeamTitle: "Na miejscu w Wielkiej Brytanii", plTeamTag: "Zespół Polska", plTeamTitle: "W Gdańsku i w całej Polsce",
-      jobsCtaText: "Jesteś inspektorem, mechanikiem, specjalistą celnym, kierowcą lub partnerem warsztatowym?", jobsCtaBtn: "Aplikuj / zostań partnerem",
-      contactEyebrow: "Zacznij poszukiwania", contactTitle: "Powiedz nam, jakiego auta z UK szukasz",
-      contactLead: "Podaj model, budżet i termin. Ten formularz demo działa tylko w przeglądarce i niczego nie wysyła.",
-      cfEmail: "E-mail", cfUk: "Biuro UK", cfPl: "Biuro Polska",
-      fName: "Imię i nazwisko", fContact: "E-mail lub telefon", fCar: "Szukane auto / model", fBudgetField: "Budżet (PLN, z kosztami)", fLang: "Preferowany język", fMsg: "Coś jeszcze?",
-      fSend: "Wyślij zapytanie (demo)", aSend: "Wyślij zgłoszenie (demo)",
-      demoOk: "Tylko demo — nic nie zostało wysłane ani zapisane. Przed startem podłącz prawdziwą obsługę formularza.",
-      formErr: "Podaj imię i nazwisko oraz kontakt (e-mail lub telefon).",
-      footDemo: "Nazwa zastępcza dla koncepcji demo. Nie jest to zgłoszenie zarejestrowanej nazwy firmy.",
-      footPhotos: "Zdjęcia: darmowe zdjęcia stockowe Pexels / Unsplash, wyłącznie ilustracyjne.",
-      demoForm: "Formularz demo", reqTitle: "Zapytaj o podobne auto", qMsg: "Uwagi (budżet, kolor, przebieg)",
-      applyTitle: "Aplikuj / zostań partnerem", aSide: "Zespół", aRole: "Stanowisko", aExp: "Doświadczenie / pomysł na współpracę",
-      repTitle: "Przykładowy raport z inspekcji", repExample: "Przykładowa karta oceny", repMicron: "µm",
-      repInspector: "Inspektor", repHpi: "Kontrola typu HPI", repObd: "Diagnostyka", repTyres: "Opony", repNotes: "Uwagi inspektora",
-      paintTitle: "Mapa grubości lakieru (przykładowe odczyty, µm)",
-      pHood: "Maska", pRoof: "Dach", pTrunk: "Bagażnik", pFlF: "Lewy błotnik przód", pFlD: "Lewe drzwi przód", pRlD: "Lewe drzwi tył", pRlQ: "Lewy błotnik tył",
-      pFrF: "Prawy błotnik przód", pFrD: "Prawe drzwi przód", pRrD: "Prawe drzwi tył", pRrQ: "Prawy błotnik tył",
-      lgOk: "Zakres fabryczny", lgFilm: "Folia ochronna / grubsza powłoka", lgRespray: "Element lakierowany",
-      repFoot: "Przykładowy raport wyłącznie demonstracyjny. Nie jest to inspekcja prawdziwego pojazdu.",
-      close: "Zamknij",
-      docTitle: "Albion Bridge Motors (Demo) — Sprawdzone auta z UK, dostarczone do Polski"
+    fr: {
+      skip: "Aller au contenu",
+      brandSub: "MOTORS · UK ⇄ AFRIQUE DE L'OUEST",
+      demoStrip: "CONCEPT DÉMO · « Albion Bridge Motors » est une marque fictive — véhicules, prix, notes et contacts sont des exemples",
+      navProcess: "Comment ça marche", navInspection: "Inspection", navStock: "Exemples", navCalc: "Calculateur", navJobs: "Emplois", navContact: "Demander un véhicule",
+      heroEyebrow: "Sourcing LHD au UK · Inspection 150 points · Livraison Lagos, Tema & Cotonou",
+      heroTitle: "Voitures LHD sourcées au UK.<br><em>Inspectées</em>, garanties<br>par écrit, expédiées en Afrique de l'Ouest.",
+      heroLead: "Un mécanicien indépendant au Royaume-Uni inspecte le véhicule — y compris la conduite à gauche (LHD) et la limite d'âge — avant tout paiement. Nos partenaires en Afrique de l'Ouest assurent le dédouanement et la livraison de Tilbury/Southampton jusqu'à Lagos, Tema, Cotonou ou Dakar.",
+      ctaCalc: "Estimer le coût rendu", ctaInspect: "Voir l'inspection",
+      statPoints: "points inspectés", statVideo: "stock LHD conforme au port", statTeams: "équipes régionales, un pont", statLang: "service bilingue EN / FR",
+      processEyebrow: "Le modèle birégional", processTitle: "Deux équipes, un véhicule, zéro mauvaise surprise au port",
+      processLead: "Un spécialiste au Royaume-Uni trouve, vérifie la conformité LHD/âge et inspecte la voiture sur place. Une équipe en Afrique de l'Ouest la dédouane et vous remet les clés — créant des emplois qualifiés dans les deux régions.",
+      ukKicker: "Côté Royaume-Uni", ukTitle: "Sourcing, inspection & export portuaire",
+      uk1t: "Cahier des charges & sélection LHD", uk1d: "Indiquez modèle, port de destination et budget. Nos acheteurs au UK sélectionnent des véhicules LHD vérifiés respectant les limites d'âge (12 ans Nigeria, 15 ans Ghana).",
+      uk2t: "Contrôle HPI, VIN & éligibilité export", uk2d: "Vérification complète : aucun crédit en cours, vol ou épave Cat S/N, continuité kilométrique MOT et documents V5C/export avant déplacement.",
+      uk3t: "Inspection physique 150 points", uk3d: "Un mécanicien indépendant vérifie moteur, refroidissement et climatisation, épaisseur de peinture en microns, scan OBD-II et essai routier.",
+      uk4t: "Vidéo HD en direct & dépôt au port UK", uk4d: "Vous validez la vidéo HD non montée et le rapport signé avant d'acheter. Le véhicule rejoint Tilbury, Southampton ou Sheerness en RoRo ou conteneur.",
+      waKicker: "Côté Nigeria & Afrique de l'Ouest", waTitle: "Dédouanement, transport sécurisé & livraison",
+      wa1t: "Fret maritime suivi (RoRo ou Conteneur)", wa1d: "Traversée assurée depuis les ports britanniques vers Lagos (Tin Can / PTML), Tema (Ghana), Cotonou (Bénin) ou Dakar (Sénégal) avec suivi Bill of Lading.",
+      wa2t: "Dédouanement par transitaire agréé", wa2d: "Nos transitaires agréés gèrent droits de douane (NCS / GRA / UEMOA), taxe NAC, TVA et mainlevée portuaire sur justificatifs officiels.",
+      wa3t: "Audit à l'arrivée & contrôle pré-livraison", wa3d: "Notre atelier partenaire compare l'état à l'arrivée au dossier UK 150 points, contrôle batterie, fluides, pneus et clim, et prépare l'immatriculation.",
+      wa4t: "Transport sécurisé & remise des clés", wa4d: "Livraison sur plateau vers Lagos, Abuja, Port Harcourt, Accra, Cotonou ou votre ville — remise en main propre à vous ou votre famille.",
+      inspEyebrow: "Inspection garantie 150 points", inspTitle: "Chaque point écrit noir sur blanc avant l'embarquement",
+      inspLead: "Explorez les quatre domaines de contrôle. Chaque véhicule reçoit un rapport signé, une carte peinture, un test clim/refroidissement, une vérification LHD/âge et une vidéo HD non montée.",
+      ringLabel: "points vérifiés", ptsLabel: "points",
+      inspCaption: "Mécanicien indépendant au Royaume-Uni — photo stock illustrative.",
+      stockEyebrow: "Exemples de véhicules LHD inspectés", stockTitle: "À quoi ressemble un dossier prêt à l'export",
+      stockLead: "Ces quatre véhicules conduite à gauche (LHD) sont des exemples illustratifs uniquement — pas un stock réel à vendre.",
+      fAll: "Tous les exemples", fBudget: "Moins de 25 000 £ au UK", noResults: "Aucun exemple ne correspond à ce filtre.",
+      exampleBadge: "Exemple LHD", ukPrice: "Prix exemple UK", landed: "Est. rendu ({port})",
+      viewReport: "Voir l'exemple de rapport", requestSimilar: "Demander un modèle similaire", miles: "mi",
+      calcEyebrow: "Coût rendu UK → Afrique de l'Ouest", calcTitle: "Estimez le coût total rendu à votre port",
+      calcLead: "Choisissez Nigeria (Lagos), Ghana (Tema) ou Bénin (Cotonou), RoRo ou Conteneur, et ajustez librement chaque taux ou frais.",
+      cDest: "Pays et port de destination", cPrice: "Prix d'achat au UK (GBP)", cShip: "Mode d'expédition (Tilbury / Southampton)",
+      cRate: "Taux de change (GBP → {cur})", cFreight: "Fret maritime + export UK (GBP)", cInspection: "Inspection 150 pts & sourcing UK (GBP)",
+      cClearing: "Dédouanement port & livraison ({cur})", cReset: "Réinitialiser les valeurs du port", exampleEstimate: "Estimation exemple",
+      rSub: "≈ {gbp} véhicule + fret · à {rate} {cur} par £ · droits estimés et dédouanement inclus",
+      bCar: "Prix du véhicule ({cur})", bFreight: "Fret maritime & export UK ({cur})", bCif: "Valeur en douane CIF (auto + fret)",
+      bDuty: "Droits de douane ({pct})", bLevy: "{name}", bVat: "TVA import ({pct})",
+      bInspection: "Inspection 150 pts & sourcing UK (exemple)", bClearing: "Dédouanement & livraison (exemple)", bTotal: "Coût total rendu estimé",
+      lCar: "Véhicule", lShip: "Fret", lTax: "Douane + taxes + TVA", lFees: "Inspection & transit",
+      discTitle: "Estimation indicative uniquement.",
+      discText: "La valeur en douane, le taux de change, les droits, la taxe NAC/régionale et les frais portuaires finaux sont fixés par Nigeria Customs (NCS), GRA (Ghana) ou les douanes locales. Confirmez chaque montant et l'éligibilité âge/LHD avec un transitaire agréé avant l'achat.",
+      src1: "Droits & taxe NAC 5 % Nigeria 2026 (nov. 2026)", src2: "Règles import 15 ans Ghana (oct./nov. 2026)", src3: "Fret RoRo UK–Lagos & résumé NCS (déc. 2026)",
+      jobsEyebrow: "Créer des emplois dans les deux régions", jobsTitle: "Des métiers qualifiés au UK et en Afrique de l'Ouest",
+      jobsLead: "Chaque véhicule exporté crée des emplois réels des deux côtés : inspecteurs, acheteurs LHD et coordinateurs portuaires au UK ; transitaires agréés, chauffeurs plateau, mécaniciens et conseillers au Nigeria, Ghana, Bénin et Sénégal.",
+      ukTeamTag: "Équipe UK", ukTeamTitle: "Sur le terrain au Royaume-Uni", waTeamTag: "Équipe Afrique de l'Ouest", waTeamTitle: "Lagos · Tema · Cotonou · Dakar",
+      jobsCtaText: "Inspecteur UK, transitaire agréé, transporteur plateau ou atelier partenaire ?", jobsCtaBtn: "Postuler / Devenir partenaire",
+      contactEyebrow: "Lancer votre recherche", contactTitle: "Indiquez le véhicule que vous souhaitez importer du UK",
+      contactLead: "Précisez modèle, port de destination et budget. Ce formulaire démo reste dans votre navigateur et n'envoie rien.",
+      cfEmail: "E-mail", cfUk: "Hub UK", cfWa: "Hubs Afrique de l'Ouest",
+      fName: "Nom complet", fContact: "E-mail, téléphone ou WhatsApp", fCar: "Véhicule / modèle souhaité (LHD)", fBudgetField: "Budget (GBP ou devise locale, rendu)", fPort: "Port de destination", fMsg: "Autres précisions ?",
+      fSend: "Envoyer la demande (démo)", aSend: "Envoyer la candidature (démo)",
+      demoOk: "Mode démo — rien n'a été envoyé ni enregistré. Connectez un serveur de formulaire avant mise en ligne.",
+      formErr: "Veuillez indiquer votre nom et un contact (e-mail, téléphone ou WhatsApp).",
+      footDemo: "Marque fictive pour démonstration. Ne constitue pas une société enregistrée.",
+      footPhotos: "Photos : banques d'images libres Pexels / Unsplash, à titre illustratif uniquement.",
+      demoForm: "Formulaire démo", reqTitle: "Demander un véhicule similaire", qMsg: "Notes (port, budget, couleur)",
+      applyTitle: "Postuler / Devenir partenaire", aSide: "Région", aRole: "Poste", aExp: "Expérience / agrément douane / idée de partenariat",
+      repTitle: "Exemple de rapport d'inspection", repExample: "Fiche d'évaluation exemple",
+      repInspector: "Inspecteur", repHpi: "Contrôle HPI & LHD", repObd: "Diagnostic & Clim", repTyres: "Pneus", repNotes: "Notes de l'inspecteur",
+      paintTitle: "Carte d'épaisseur de peinture (exemples, µm)",
+      pHood: "Capot", pRoof: "Toit", pTrunk: "Coffre", pFlF: "Aile AV G", pFlD: "Porte AV G", pRlD: "Porte AR G", pRlQ: "Aile AR G",
+      pFrF: "Aile AV D", pFrD: "Porte AV D", pRrD: "Porte AR D", pRrQ: "Aile AR D",
+      lgOk: "Plage d'usine", lgFilm: "Film PPF / couche épaisse", lgRespray: "Panneau repeint",
+      repFoot: "Rapport exemple uniquement démonstratif. Ne concerne aucun véhicule réel.",
+      close: "Fermer",
+      docTitle: "Albion Bridge Motors (Démo) — Véhicules LHD inspectés au UK, livrés en Afrique de l'Ouest"
     }
   };
 
@@ -146,9 +148,9 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
   let lang = "en";
-  try { const saved = localStorage.getItem("abm-lang"); if (saved === "pl" || saved === "en") lang = saved; } catch (e) {}
+  try { const saved = localStorage.getItem("abm-wa-lang"); if (saved === "fr" || saved === "en") lang = saved; } catch (e) {}
   const t = (k) => (I18N[lang] && I18N[lang][k]) ?? I18N.en[k] ?? k;
-  const L = (obj, key) => obj[key + (lang === "pl" ? "Pl" : "En")] ?? obj[key + "En"];
+  const L = (obj, key) => obj[key + (lang === "fr" ? "Fr" : "En")] ?? obj[key + "En"];
 
   const data = { config: null, inspection: null, listings: [], jobs: null };
   let activeTab = 0;
@@ -156,42 +158,50 @@
   let currentReport = null;
   let currentRequestCar = null;
 
-  const locale = () => (lang === "pl" ? "pl-PL" : "en-GB");
-  const fmtPln = (n) => new Intl.NumberFormat(locale(), { style: "currency", currency: "PLN", maximumFractionDigits: 0 }).format(Math.round(n));
+  const locale = () => (lang === "fr" ? "fr-FR" : "en-GB");
   const fmtGbp = (n) => new Intl.NumberFormat(locale(), { style: "currency", currency: "GBP", maximumFractionDigits: 0 }).format(Math.round(n));
+  const fmtLocal = (n, cur) => {
+    try { return new Intl.NumberFormat(locale(), { style: "currency", currency: cur, maximumFractionDigits: 0 }).format(Math.round(n)); }
+    catch { return new Intl.NumberFormat(locale(), { maximumFractionDigits: 0 }).format(Math.round(n)) + " " + cur; }
+  };
   const fmtPct = (r) => new Intl.NumberFormat(locale(), { maximumFractionDigits: 2 }).format(r * 100) + "%";
   const fmtNum = (n) => new Intl.NumberFormat(locale()).format(n);
 
-  function computeLanded(o) {
-    const rate = Math.max(0, +o.rate || 0);
-    const carPln = Math.max(0, +o.priceGbp || 0) * rate;
-    const transport = Math.max(0, +o.transport || 0);
-    const customsValue = carPln + transport;
-    const dutyRate = o.ukOrigin ? +o.ukOriginDuty : +o.standardDuty;
-    const duty = customsValue * dutyRate;
-    const excise = (customsValue + duty) * (+o.exciseRate || 0);
-    const vat = (customsValue + duty + excise) * (+o.vatRate || 0);
-    const inspection = Math.max(0, +o.inspection || 0);
-    const workshop = Math.max(0, +o.workshop || 0);
-    const taxes = duty + excise + vat;
-    const fees = inspection + workshop;
-    const total = carPln + transport + taxes + fees;
-    return { carPln, transport, customsValue, dutyRate, duty, excise, vat, inspection, workshop, taxes, fees, total };
+  function computeLandedWA(o) {
+    const rate = Math.max(0, +o.fxRate || 0);
+    const carLocal = Math.max(0, +o.priceGbp || 0) * rate;
+    const freightLocal = Math.max(0, +o.freightGbp || 0) * rate;
+    const cif = carLocal + freightLocal;
+    const duty = cif * (+o.dutyRate || 0);
+    const levy = cif * (+o.levyRate || 0);
+    const vat = (cif + duty + levy) * (+o.vatRate || 0);
+    const inspectionLocal = Math.max(0, +o.inspectionGbp || 0) * rate;
+    const clearingLocal = Math.max(0, +o.clearingLocal || 0);
+    const taxes = duty + levy + vat;
+    const fees = inspectionLocal + clearingLocal;
+    const total = carLocal + freightLocal + taxes + fees;
+    return { carLocal, freightLocal, cif, duty, levy, vat, inspectionLocal, clearingLocal, taxes, fees, total };
   }
-  window.ABM = { computeLanded };
+  window.ABM = { computeLandedWA };
 
-  function bracket(id) {
-    const list = data.config?.calculatorDefaults?.exciseBrackets || [];
-    return list.find((b) => b.id === id) || list[0] || { rate: 0.031 };
+  function currentDest() {
+    const list = data.config?.calculatorDefaults?.destinations || [];
+    const sel = $("#c-dest")?.value;
+    return list.find((d) => d.id === sel) || list[0];
   }
-
+  function currentShip() {
+    const list = data.config?.calculatorDefaults?.shippingMethods || [];
+    const sel = $("#c-ship")?.value;
+    return list.find((s) => s.id === sel) || list[0];
+  }
   function estimateListing(car) {
+    const dest = currentDest();
     const d = data.config.calculatorDefaults;
-    return computeLanded({
-      priceGbp: car.ukPriceGbp, rate: d.gbpToPln, transport: d.transportPln, inspection: d.inspectionPln, workshop: d.workshopCompliancePln,
-      vatRate: d.vatRate, standardDuty: d.standardCustomsDutyRate, ukOriginDuty: d.ukOriginCustomsDutyRate,
-      ukOrigin: false, exciseRate: bracket(car.exciseBracket).rate
-    }).total;
+    const r = computeLandedWA({
+      priceGbp: car.ukPriceGbp, freightGbp: d.shippingMethods[0].freightGbp, inspectionGbp: d.inspectionGbp,
+      fxRate: dest.fxRate, dutyRate: dest.dutyRate, levyRate: dest.levyRate, vatRate: dest.vatRate, clearingLocal: dest.clearingLocal
+    });
+    return { total: r.total, cur: dest.currency, port: L(dest, "port") };
   }
 
   function applyStaticI18n() {
@@ -226,19 +236,19 @@
   function renderFilters() {
     const cats = [
       ["all", t("fAll")],
-      ["saloon", lang === "pl" ? "Limuzyny" : "Saloons"],
-      ["suv", "SUV"],
-      ["ev", lang === "pl" ? "Elektryczne" : "Electric"],
-      ["coupe", lang === "pl" ? "Sportowe GT" : "GT coupés"],
+      ["suv", "SUV / 4x4"],
+      ["saloon", lang === "fr" ? "Berlines" : "Saloons"],
+      ["ev", lang === "fr" ? "Électrique" : "Electric"],
+      ["coupe", lang === "fr" ? "GT Prestige" : "Prestige GT"],
       ["budget", t("fBudget")]
     ];
     $("#filters").innerHTML = cats.map(([id, label]) => '<button type="button" class="chip" data-filter="' + id + '" aria-pressed="' + (filter === id) + '">' + esc(label) + '</button>').join("");
   }
 
   function renderListings() {
-    const items = data.listings.map((c) => ({ ...c, landed: estimateListing(c) })).filter((c) => {
+    const items = data.listings.map((c) => ({ ...c, est: estimateListing(c) })).filter((c) => {
       if (filter === "all") return true;
-      if (filter === "budget") return c.landed < 150000;
+      if (filter === "budget") return c.ukPriceGbp < 25000;
       return c.category === filter;
     });
     $("#empty-note").hidden = items.length > 0;
@@ -251,41 +261,66 @@
       '<p class="sub">' + esc(L(c, "subtitle")) + ' · ' + esc(c.locationUk) + '</p>' +
       '<div class="specs"><span>' + c.year + '</span><span>' + fmtNum(c.mileageMiles) + ' ' + esc(t("miles")) + '</span><span>' + esc(c.engine) + '</span><span>' + esc(L(c, "transmission")) + '</span></div>' +
       '<div class="prices"><div><span>' + esc(t("ukPrice")) + '</span><strong>' + fmtGbp(c.ukPriceGbp) + '</strong></div>' +
-      '<div class="landed"><span>' + esc(t("landed")) + '</span><strong>' + fmtPln(c.landed) + '</strong></div></div>' +
+      '<div class="landed"><span>' + esc(t("landed").replace("{port}", c.est.port)) + '</span><strong>' + fmtLocal(c.est.total, c.est.cur) + '</strong></div></div>' +
       '<ul class="hl">' + L(c, "highlights").map((h) => '<li>' + esc(h) + '</li>').join("") + '</ul>' +
       '<div class="card-actions"><button class="btn btn-ghost" type="button" data-report="' + c.id + '">' + esc(t("viewReport")) + '</button>' +
       '<button class="btn btn-dark" type="button" data-request="' + c.id + '">' + esc(t("requestSimilar")) + '</button></div></div></article>').join("");
   }
 
-  function renderEngineOptions() {
-    const sel = $("#c-engine");
-    const prev = sel.value;
-    sel.innerHTML = (data.config.calculatorDefaults.exciseBrackets || []).map((b) => '<option value="' + b.id + '">' + esc(L(b, "label")) + '</option>').join("");
-    if (prev) sel.value = prev;
+  function renderCalcSelects() {
+    const d = data.config.calculatorDefaults;
+    const prevDest = $("#c-dest").value;
+    $("#c-dest").innerHTML = d.destinations.map((x) => '<option value="' + x.id + '">' + esc(L(x, "label")) + '</option>').join("");
+    if (prevDest) $("#c-dest").value = prevDest;
+
+    const prevShip = $("#c-ship").value;
+    $("#c-ship").innerHTML = d.shippingMethods.map((x) => '<option value="' + x.id + '">' + esc(L(x, "label")) + '</option>').join("");
+    if (prevShip) $("#c-ship").value = prevShip;
+  }
+
+  function syncPortDefaults() {
+    const dest = currentDest();
+    const ship = currentShip();
+    $("#c-rate").value = dest.fxRate;
+    $("#c-clearing").value = dest.clearingLocal;
+    $("#c-freight").value = ship.freightGbp;
+    $("#c-inspection").value = data.config.calculatorDefaults.inspectionGbp;
   }
 
   function num(id) { const v = parseFloat($(id).value); return Number.isFinite(v) && v >= 0 ? v : 0; }
 
   function renderCalc() {
-    const d = data.config.calculatorDefaults;
-    const br = bracket($("#c-engine").value);
-    const r = computeLanded({
-      priceGbp: num("#c-price"), rate: num("#c-rate"), transport: num("#c-transport"), inspection: num("#c-inspection"), workshop: num("#c-workshop"),
-      vatRate: d.vatRate, standardDuty: d.standardCustomsDutyRate, ukOriginDuty: d.ukOriginCustomsDutyRate,
-      ukOrigin: $("#c-origin").value === "uk", exciseRate: br.rate
+    const dest = currentDest();
+    const cur = dest.currency;
+    $("#l-rate").textContent = t("cRate").replace("{cur}", cur);
+    $("#l-clearing").textContent = t("cClearing").replace("{cur}", cur);
+
+    const r = computeLandedWA({
+      priceGbp: num("#c-price"), freightGbp: num("#c-freight"), inspectionGbp: num("#c-inspection"),
+      fxRate: num("#c-rate"), dutyRate: dest.dutyRate, levyRate: dest.levyRate, vatRate: dest.vatRate, clearingLocal: num("#c-clearing")
     });
-    $("#r-total").textContent = fmtPln(r.total);
-    $("#r-sub").textContent = t("rSub").replace("{gbp}", fmtGbp(num("#c-price"))).replace("{rate}", new Intl.NumberFormat(locale(), { minimumFractionDigits: 2, maximumFractionDigits: 4 }).format(num("#c-rate")));
+    $("#r-total").textContent = fmtLocal(r.total, cur);
+    $("#r-sub").textContent = t("rSub")
+      .replace("{gbp}", fmtGbp(num("#c-price") + num("#c-freight")))
+      .replace("{rate}", new Intl.NumberFormat(locale(), { maximumFractionDigits: 2 }).format(num("#c-rate")))
+      .replace("{cur}", cur);
+    $("#r-rule").textContent = L(dest, "ruleNote");
+
     const rows = [
-      [t("bCar"), r.carPln], [t("bTransport"), r.transport], [t("bCustomsValue"), r.customsValue, "cv"],
-      [t("bDuty").replace("{pct}", fmtPct(r.dutyRate)), r.duty],
-      [t("bExcise").replace("{pct}", fmtPct(br.rate)), r.excise],
-      [t("bVat"), r.vat], [t("bInspection"), r.inspection], [t("bWorkshop"), r.workshop]
+      [t("bCar").replace("{cur}", cur), r.carLocal],
+      [t("bFreight").replace("{cur}", cur), r.freightLocal],
+      [t("bCif"), r.cif, "cv"],
+      [t("bDuty").replace("{pct}", fmtPct(dest.dutyRate)), r.duty],
+      [t("bLevy").replace("{name}", L(dest, "levyName")), r.levy],
+      [t("bVat").replace("{pct}", fmtPct(dest.vatRate)), r.vat],
+      [t("bInspection"), r.inspectionLocal],
+      [t("bClearing"), r.clearingLocal]
     ];
-    $("#r-breakdown").innerHTML = rows.map(([k, v, cls]) => '<div' + (cls ? ' class="cv"' : '') + '><dt>' + esc(k) + '</dt><dd>' + fmtPln(v) + '</dd></div>').join("") +
-      '<div class="total"><dt>' + esc(t("bTotal")) + '</dt><dd>' + fmtPln(r.total) + '</dd></div>';
+    $("#r-breakdown").innerHTML = rows.map(([k, v, cls]) => '<div' + (cls ? ' class="cv"' : '') + '><dt>' + esc(k) + '</dt><dd>' + fmtLocal(v, cur) + '</dd></div>').join("") +
+      '<div class="total"><dt>' + esc(t("bTotal")) + '</dt><dd>' + fmtLocal(r.total, cur) + '</dd></div>';
+
     const segs = [
-      [t("lCar"), r.carPln, "#1a1d22"], [t("lTransport"), r.transport, "#8c8577"], [t("lTax"), r.taxes, "#c89d54"], [t("lFees"), r.fees, "#b9ad92"]
+      [t("lCar"), r.carLocal, "#1a1d22"], [t("lShip"), r.freightLocal, "#8c8577"], [t("lTax"), r.taxes, "#c89d54"], [t("lFees"), r.fees, "#4f8a63"]
     ];
     const sum = segs.reduce((s, x) => s + x[1], 0) || 1;
     $("#r-bar").innerHTML = segs.map(([k, v, col]) => '<i style="width:' + ((v / sum) * 100) + '%;background:' + col + '"></i>').join("");
@@ -300,12 +335,12 @@
   }
   function renderJobs() {
     $("#jobs-uk").innerHTML = data.jobs.ukTeam.map(jobCard).join("");
-    $("#jobs-pl").innerHTML = data.jobs.plTeam.map(jobCard).join("");
+    $("#jobs-wa").innerHTML = data.jobs.waTeam.map(jobCard).join("");
     renderRoleOptions();
   }
   function renderRoleOptions() {
     const side = $("#a-side").value;
-    const list = side === "pl" ? data.jobs.plTeam : data.jobs.ukTeam;
+    const list = side === "wa" ? data.jobs.waTeam : data.jobs.ukTeam;
     $("#a-role").innerHTML = list.map((j) => '<option value="' + j.id + '">' + esc(L(j, "title")) + '</option>').join("");
   }
 
@@ -313,7 +348,7 @@
     const b = data.config.brand;
     $("#cf-email").textContent = b.email;
     $("#cf-uk").textContent = b.hqUk;
-    $("#cf-pl").textContent = b.hqPl;
+    $("#cf-wa").textContent = b.hqWa;
   }
 
   function paintClass(v) {
@@ -355,14 +390,14 @@
   function renderAll() {
     applyStaticI18n();
     if (!data.config) return;
-    renderInspection(); renderFilters(); renderListings(); renderEngineOptions(); renderCalc(); renderJobs(); renderContactFacts();
+    renderInspection(); renderFilters(); renderCalcSelects(); renderListings(); renderCalc(); renderJobs(); renderContactFacts();
     if ($("#report-modal").open) renderReport();
     if (currentRequestCar) $("#request-car").textContent = currentRequestCar.title;
   }
   function setLang(next) {
-    if (next !== "en" && next !== "pl") return;
+    if (next !== "en" && next !== "fr") return;
     lang = next;
-    try { localStorage.setItem("abm-lang", lang); } catch (e) {}
+    try { localStorage.setItem("abm-wa-lang", lang); } catch (e) {}
     renderAll();
   }
 
@@ -425,10 +460,11 @@
     $("#open-apply").addEventListener("click", () => { $("#apply-status").textContent = ""; openDialog($("#apply-modal")); });
     $("#a-side").addEventListener("change", renderRoleOptions);
 
+    $("#c-dest").addEventListener("change", () => { syncPortDefaults(); renderListings(); renderCalc(); });
+    $("#c-ship").addEventListener("change", () => { $("#c-freight").value = currentShip().freightGbp; renderCalc(); });
     $("#calc-form").addEventListener("input", renderCalc);
-    $("#calc-form").addEventListener("change", renderCalc);
     $("#calc-form").addEventListener("submit", (e) => e.preventDefault());
-    $("#calc-form").addEventListener("reset", () => setTimeout(renderCalc, 0));
+    $("#c-reset").addEventListener("click", () => { $("#c-price").value = data.config.calculatorDefaults.ukPriceGbp; syncPortDefaults(); renderCalc(); });
 
     handleForm($("#contact-form"), $("#contact-status"), "#f-name", "#f-contact");
     handleForm($("#request-form"), $("#request-status"), "#q-name", "#q-contact");
@@ -446,10 +482,11 @@
     applyStaticI18n();
     try {
       const [config, inspection, listings, jobs] = await Promise.all([
-        loadJSON("data/config.json?v=1"), loadJSON("data/inspection.json?v=1"), loadJSON("data/listings.json?v=1"), loadJSON("data/jobs.json?v=1")
+        loadJSON("data/config.json?v=4"), loadJSON("data/inspection.json?v=4"), loadJSON("data/listings.json?v=4"), loadJSON("data/jobs.json?v=4")
       ]);
       Object.assign(data, { config, inspection, listings, jobs });
-      $("#c-rate").value = config.calculatorDefaults.gbpToPln;
+      renderCalcSelects();
+      syncPortDefaults();
       renderAll();
     } catch (err) {
       console.error("Data load failed", err);

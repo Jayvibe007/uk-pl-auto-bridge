@@ -1,4 +1,4 @@
-# Sources & Asset Licenses
+# Sources & Asset Licenses (UK → Nigeria & West Africa Pivot)
 
 ## Stock Photography (Downloaded Locally & Converted to WebP)
 All images are free-to-use stock photographs from Pexels and Unsplash, converted locally to `.webp` with zero hotlinking:
@@ -9,18 +9,24 @@ All images are free-to-use stock photographs from Pexels and Unsplash, converted
 - `assets/img/listing-ev.webp` — Pexels Photo #33125984 (Pexels License)
 - `assets/img/inspection-workshop.webp` — Pexels Photo #6870313 (Pexels License)
 
-## Verified 2026 Polish Post-Brexit Import Tax Rules (Indicative Calculator Defaults)
-- **Customs Value (Wartość celna):** Vehicle price + transport & insurance to EU border (Art. 70–71 Union Customs Code).
-- **Customs Duty (Cło):** Standard 10% for non-EU passenger cars; 0% where preferential UK-origin rules under EU–UK TCA are documented or relocation exemption (*mienie przesiedleńcze*) applies.
-  - Reference: `agencjacelna.uk/kalkulator-cla-i-vat-z-uk/` & `agencjacelna.uk/odprawa-celna-samochodu-uk-polska/` (updated Oct 2026).
-- **Polish Excise Duty (Akcyza):** Art. 105, 109a & 163a of the Polish Excise Duty Act (*ustawa o podatku akcyzowym*):
-  - Petrol / Diesel / LPG ≤ 2,000 cc: **3.1%**
-  - Petrol / Diesel / LPG > 2,000 cc: **18.6%**
-  - Non-plug-in Hybrid (HEV) ≤ 2,000 cc: **1.55%**
-  - Hybrid (HEV / PHEV) 2,001–3,500 cc: **9.3%**
-  - Plug-in Hybrid (PHEV) ≤ 2,000 cc: **0% (exempt until 31 Dec 2029)**
-  - Full Electric (EV) / Hydrogen: **0% (exempt)**
-  - Reference: `akcyzawarszawa.pl/stawki-akcyzy-na-samochody` (updated Dec 2026).
-- **Import VAT:** **23%** calculated on (Customs Value + Customs Duty + Excise Duty + EU-leg transport), per Art. 30b Polish VAT Act.
-- **GBP / PLN Indicative Default:** 1 GBP = 5.30 PLN (Dec 2026 indicative market rate; NBP monthly customs rate applies for actual filings).
-- **Polish RHD Registration Rules:** M1 passenger cars require right-hand-traffic headlamps, compliant mirrors, km/h speedometer, and a Polish SKP technical inspection (*przegląd techniczny*), with eligibility subject to prior EU/pre-2021 UK registration rules or LHD conversion.
+## Verified 2026 UK → Nigeria & West Africa Import & Shipping Rules
+- **Nigeria Customs Service (NCS, late 2026):**
+  - Import Duty: **20%** of CIF value.
+  - Used-vehicle NAC Levy (*Import Adjustment Tax*): **5%** since 1 July 2026 (reduced from 15% alongside the Green Tax rollout).
+  - CISS: **1%**, ETLS: **0.5%**, VAT: **7.5%**.
+  - Vehicle Age Limit: **12 years** from year of manufacture for used passenger vehicles.
+  - Steering Rule: **Left-Hand Drive (LHD) mandatory** — Right-Hand Drive (RHD) vehicles are prohibited for normal commercial/personal import.
+  - References: `carshop.impresship.com/blog/nac-levy-on-used-cars-nigeria` (Nov 2026), `ivssuk.com/vehicle-shipping-uk-to-nigeria/` (Dec 2026).
+- **Ghana (GRA, late 2026):**
+  - Max vehicle age limit: **15 years** (effective 1 October 2026; over-age penalty tiers can apply above 10 years). **LHD mandatory**.
+  - Reference: `kitannex.com/blog/ghana-used-vehicle-import-rules-october-2026` (Nov 2026).
+- **Benin (Cotonou / WAEMU):**
+  - Major regional West African gateway (Benin, Niger, Burkina Faso, Mali). **LHD mandatory**.
+- **UK → West Africa Sea Freight (Dec 2026):**
+  - Main UK departure ports: Tilbury, Southampton, Immingham, Sheerness.
+  - Main West African ports: Lagos (Tin Can Island / PTML), Tema (Ghana), Cotonou (Benin), Dakar (Senegal).
+  - Indicative freight: RoRo from ~£1,100–£1,450 (including UK export handling); 20ft/40ft container ~£2,400–£3,200.
+- **Indicative FX Rates (Dec 2026, user-editable in calculator):**
+  - `1 GBP ≈ 1,785 NGN` (CBN rate 17 Dec 2026: ₦1,784.22)
+  - `1 GBP ≈ 15.33 GHS` (17 Dec 2026)
+  - `1 GBP ≈ 784 XOF` (Dec 2026)

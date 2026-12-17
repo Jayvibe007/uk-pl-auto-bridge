@@ -1,19 +1,14 @@
-# Albion Bridge Motors (Demo Site) — UK-to-Poland Car Sourcing & Guaranteed Inspection
+# Albion Bridge Motors (Demo Site) — UK-to-Nigeria & West Africa Car Sourcing & Guaranteed Inspection
 
-Static, bilingual (**EN / PL**) demo website for a UK-to-Poland car sourcing, dealership, and guaranteed 150-point pre-purchase inspection service that creates skilled jobs in both the United Kingdom and Poland.
+Static, bilingual (**EN / FR**) demo website for a **UK-to-Nigeria & West Africa** car sourcing, dealership, and guaranteed 150-point pre-purchase inspection service that creates skilled jobs in both the United Kingdom and West Africa.
 
 > **Important:** Brand name (**Albion Bridge Motors**), example vehicles, contact details, fee defaults, and draft guarantee terms are **clearly marked placeholders** ready to swap with real business details before commercial launch.
 
-## Low-Maintenance Configuration (`data/*.json`)
-All dynamic content lives in four clean JSON files:
-- `data/config.json` — Brand name, placeholder contact details, default GBP/PLN rate, and editable fee/tax defaults.
-- `data/listings.json` — Example vehicles, prices, categories, and full 150-point sample inspection reports (including 11-panel paint-depth micron maps).
-- `data/inspection.json` — The 4 interactive 150-point inspection tabs and draft guarantee framework.
-- `data/jobs.json` — UK Team and Poland Team roles for the two-country careers & partner network.
+## Compliance-First Positioning (LHD & Age Limits)
+Nigeria, Ghana, Benin, Senegal, and neighbouring West African nations require **Left-Hand Drive (LHD)** vehicles and enforce strict age limits (e.g. **12 years** in Nigeria, **15 years** in Ghana). Every example vehicle and inspection step highlights pre-purchase LHD & age-limit verification before shipping from Tilbury/Southampton to Lagos (Tin Can/PTML), Tema, Cotonou, or Dakar.
 
-## Before Going Live (Replace Placeholders)
-1. Update brand name, legal entity details, email, and real UK/PL phone numbers in `data/config.json` and `index.html`.
-2. Replace the 4 example vehicles in `data/listings.json` with real inspected inventory (and remove `EXAMPLE` badges).
-3. Have a solicitor/radca prawny review and finalise the written inspection guarantee terms in `data/inspection.json`.
-4. Connect the inquiry and job-application forms to a real backend endpoint (e.g. Formspree, Cloudflare Workers, or CRM webhook).
-5. Confirm customs/VAT/akcyza workflow with your licensed Polish customs agency (*agencja celna*).
+## Low-Maintenance Configuration (`data/*.json`)
+- `data/config.json` — Brand placeholder, destination ports (Nigeria NGN, Ghana GHS, Benin XOF), editable FX rates, shipping methods (RoRo vs Container), and indicative customs defaults.
+- `data/listings.json` — 4 clearly marked `EXAMPLE` LHD export vehicles with 11-panel paint-depth sample inspection reports.
+- `data/inspection.json` — Interactive 150-point scorecard (4 tabs) + draft written guarantee framework.
+- `data/jobs.json` — UK Team and Nigeria/West Africa Team roles.

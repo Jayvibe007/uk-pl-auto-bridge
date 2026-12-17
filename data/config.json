@@ -2,60 +2,85 @@
   "brand": {
     "name": "Albion Bridge Motors",
     "isPlaceholder": true,
-    "badgeEn": "EXAMPLE BRAND · DEMO SITE",
-    "badgePl": "PRZYKŁADOWA MARKA · STRONA DEMO",
+    "corridorEn": "MOTORS · UK ⇄ WEST AFRICA",
+    "corridorFr": "MOTORS · UK ⇄ AFRIQUE DE L'OUEST",
     "email": "hello@example-albionbridge.invalid",
     "phoneUk": "+44 (0) 0000 000000 [Example]",
-    "phonePl": "+48 000 000 000 [Przykład]",
-    "hqUk": "Midlands & London Inspection Hub [Example]",
-    "hqPl": "Gdańsk & Tri-City Handover Workshop [Example]"
+    "phoneWa": "+234 000 000 0000 [Example]",
+    "hqUk": "London, Midlands & Tilbury Port Hub [Example]",
+    "hqWa": "Lagos (Tin Can / PTML), Tema & Cotonou Partners [Example]"
   },
   "calculatorDefaults": {
-    "gbpToPln": 5.3,
-    "rateAsOf": "Dec 2026 (indicative)",
-    "ukPriceGbp": 14500,
-    "transportPln": 4200,
-    "inspectionPln": 1950,
-    "workshopCompliancePln": 2600,
-    "vatRate": 0.23,
-    "standardCustomsDutyRate": 0.1,
-    "ukOriginCustomsDutyRate": 0,
-    "exciseBrackets": [
+    "ukPriceGbp": 18500,
+    "inspectionGbp": 450,
+    "shippingMethods": [
       {
-        "id": "ice_small",
-        "rate": 0.031,
-        "labelEn": "Petrol / Diesel / LPG ≤ 2,000 cc (3.1%)",
-        "labelPl": "Benzyna / Diesel / LPG ≤ 2000 cm³ (3,1%)"
+        "id": "roro",
+        "freightGbp": 1250,
+        "labelEn": "RoRo Sea Freight (enclosed hold — ~£1,250 est.)",
+        "labelFr": "Fret maritime RoRo (cale fermée — ~1 250 £ est.)"
       },
       {
-        "id": "ice_large",
-        "rate": 0.186,
-        "labelEn": "Petrol / Diesel / LPG > 2,000 cc (18.6%)",
-        "labelPl": "Benzyna / Diesel / LPG > 2000 cm³ (18,6%)"
+        "id": "container",
+        "freightGbp": 2650,
+        "labelEn": "20ft / 40ft Container (high security — ~£2,650 est.)",
+        "labelFr": "Conteneur 20/40 pieds (haute sécurité — ~2 650 £ est.)"
+      }
+    ],
+    "destinations": [
+      {
+        "id": "ng",
+        "currency": "NGN",
+        "symbol": "₦",
+        "fxRate": 1785,
+        "labelEn": "Nigeria — Lagos (Tin Can Island / PTML) · NGN",
+        "labelFr": "Nigeria — Lagos (Tin Can Island / PTML) · NGN",
+        "portEn": "Lagos (Tin Can / PTML)",
+        "portFr": "Lagos (Tin Can / PTML)",
+        "dutyRate": 0.2,
+        "levyRate": 0.065,
+        "levyNameEn": "NAC Levy (5%) + CISS (1%) + ETLS (0.5%)",
+        "levyNameFr": "Taxe NAC (5 %) + CISS (1 %) + ETLS (0,5 %)",
+        "vatRate": 0.075,
+        "clearingLocal": 950000,
+        "ruleNoteEn": "Nigeria (NCS 2026): LHD mandatory · 12-year max age · 20% duty + 5% used-car NAC levy (since Jul 2026) + 1% CISS + 0.5% ETLS + 7.5% VAT on CIF.",
+        "ruleNoteFr": "Nigeria (NCS 2026) : Conduite à gauche (LHD) obligatoire · 12 ans max · 20 % droits + 5 % NAC (depuis juil. 2026) + 1 % CISS + 0,5 % ETLS + 7,5 % TVA sur CIF."
       },
       {
-        "id": "hev_small",
-        "rate": 0.0155,
-        "labelEn": "Hybrid HEV (non-plug-in) ≤ 2,000 cc (1.55%)",
-        "labelPl": "Hybryda HEV ≤ 2000 cm³ (1,55%)"
+        "id": "gh",
+        "currency": "GHS",
+        "symbol": "GH₵",
+        "fxRate": 15.33,
+        "labelEn": "Ghana — Tema Port · GHS",
+        "labelFr": "Ghana — Port de Tema · GHS",
+        "portEn": "Tema Port, Ghana",
+        "portFr": "Port de Tema, Ghana",
+        "dutyRate": 0.2,
+        "levyRate": 0.07,
+        "levyNameEn": "NHIL / GETFund / ECOWAS & AU Levies (~7% est.)",
+        "levyNameFr": "Taxes NHIL / GETFund / CEDEAO (~7 % est.)",
+        "vatRate": 0.15,
+        "clearingLocal": 14500,
+        "ruleNoteEn": "Ghana (GRA 2026): LHD mandatory · 15-year max age limit (from Oct 2026; over-age penalties may apply above 10 yrs). Confirm exact GRA valuation with a licensed clearing agent.",
+        "ruleNoteFr": "Ghana (GRA 2026) : Conduite à gauche (LHD) obligatoire · limite de 15 ans (depuis oct. 2026 ; pénalités possibles au-delà de 10 ans). À confirmer avec un transitaire agréé."
       },
       {
-        "id": "hev_mid",
-        "rate": 0.093,
-        "labelEn": "Hybrid HEV / PHEV 2,001–3,500 cc (9.3%)",
-        "labelPl": "Hybryda HEV / PHEV 2001–3500 cm³ (9,3%)"
-      },
-      {
-        "id": "phev_small",
-        "rate": 0,
-        "labelEn": "Plug-in Hybrid (PHEV) ≤ 2,000 cc (0% — exempt to 2029)",
-        "labelPl": "Hybryda Plug-in (PHEV) ≤ 2000 cm³ (0% — zwolnienie do 2029)"
-      },
-      {
-        "id": "ev",
-        "rate": 0,
-        "labelEn": "Full Electric (EV) / Hydrogen (0% — exempt)",
-        "labelPl": "Elektryczny (EV) / Wodorowy (0% — zwolnienie)"
+        "id": "bj",
+        "currency": "XOF",
+        "symbol": "CFA",
+        "fxRate": 784,
+        "labelEn": "Benin — Cotonou / Regional Transit · XOF",
+        "labelFr": "Bénin — Cotonou / Transit Régional · XOF",
+        "portEn": "Cotonou Port, Benin",
+        "portFr": "Port de Cotonou, Bénin",
+        "dutyRate": 0.2,
+        "levyRate": 0.035,
+        "levyNameEn": "WAEMU / ECOWAS Statistical & Community Levies (~3.5% est.)",
+        "levyNameFr": "Redevances UEMOA / CEDEAO & statistiques (~3,5 % est.)",
+        "vatRate": 0.18,
+        "clearingLocal": 650000,
+        "ruleNoteEn": "Benin (Cotonou / WAEMU): LHD mandatory · Major West African regional gateway (Benin, Niger, Burkina Faso, Mali). Confirm local customs/transit regime with a licensed transitaire.",
+        "ruleNoteFr": "Bénin (Cotonou / UEMOA) : Conduite à gauche (LHD) obligatoire · Hub régional vers le Bénin, Niger, Burkina Faso et Mali. À confirmer avec un transitaire agréé."
       }
     ]
   }

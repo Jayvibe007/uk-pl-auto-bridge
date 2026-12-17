@@ -2,109 +2,109 @@
   "ukTeam": [
     {
       "id": "uk-inspector",
-      "titleEn": "Independent Vehicle Inspector (150-Point)",
-      "titlePl": "Niezależny Inspektor Pojazdów (150 pkt)",
-      "regionEn": "London · Midlands · North-West · Scotland",
-      "regionPl": "Londyn · Midlands · Północny Zachód · Szkocja",
+      "titleEn": "Independent UK Vehicle Inspector (150-Point)",
+      "titleFr": "Inspecteur Automobile Indépendant au UK (150 pts)",
+      "regionEn": "London · Midlands · South-East · North-West",
+      "regionFr": "Londres · Midlands · Sud-Est · Nord-Ouest",
       "typeEn": "Per-inspection fee or Full-time",
-      "typePl": "Rozliczenie za inspekcję lub etat",
-      "descEn": "Carry out on-site mechanical, paint-depth, OBD-II, and road-test audits at UK dealers and private sellers, plus film unedited HD walkarounds for Polish buyers.",
-      "descPl": "Wykonywanie na miejscu oględzin mechanicznych, pomiaru lakieru, diagnostyki OBD-II i jazd próbnych u sprzedawców w UK oraz nagrywanie wideo HD dla klientów z Polski.",
+      "typeFr": "Forfait par inspection ou temps plein",
+      "descEn": "Carry out on-site mechanical, cooling/AC, paint-depth, OBD-II, LHD & age-compliance audits across UK dealers and private sellers, plus film unedited HD walkarounds for West African buyers.",
+      "descFr": "Réaliser sur place les audits mécaniques, clim, peinture, OBD-II et conformité LHD/âge au Royaume-Uni, et filmer des présentations vidéo HD non montées pour les acheteurs ouest-africains.",
       "reqsEn": [
         "IMI Level 3+ or proven master-tech experience",
         "Own calibrated paint meter & dealer-grade OBD scanner",
         "Clean UK driving licence & trade-plate insurance"
       ],
-      "reqsPl": [
-        "Kwalifikacje IMI Level 3+ lub doświadczenie mechanika",
-        "Własny miernik lakieru i zaawansowany skaner OBD-II",
-        "Prawo jazdy UK oraz ubezpieczenie jazd próbnych"
+      "reqsFr": [
+        "Diplôme IMI Level 3+ ou expérience confirmée de mécanicien",
+        "Micromètre calibré et valise OBD professionnelle",
+        "Permis UK propre et assurance essais routiers"
       ]
     },
     {
       "id": "uk-sourcing",
-      "titleEn": "UK Automotive Sourcing Buyer",
-      "titlePl": "Specjalista ds. Pozyskiwania Aut (UK)",
-      "regionEn": "Remote UK + Regional Auction Hubs",
-      "regionPl": "Zdalnie w UK + lokalne domy aukcyjne",
+      "titleEn": "UK / EU LHD Sourcing Buyer & Port Coordinator",
+      "titleFr": "Acheteur Sourcing LHD (UK/EU) & Coordinateur Portuaire",
+      "regionEn": "Remote UK + Tilbury / Southampton Ports",
+      "regionFr": "Télétravail UK + Ports de Tilbury / Southampton",
       "typeEn": "Base + Per-vehicle commission",
-      "typePl": "Podstawa + prowizja od pojazdu",
-      "descEn": "Track down clean, single-owner UK main-dealer trade-ins and enthusiast stock, pre-screen V5C/MOT/HPI records, and negotiate transparent net prices.",
-      "descPl": "Wyszukiwanie pewnych aut z brytyjskich salonów i rąk prywatnych, wstępna weryfikacja V5C/MOT/HPI oraz negocjacja cen zakupu.",
+      "typeFr": "Fixe + commission par véhicule",
+      "descEn": "Source verified Left-Hand Drive (LHD) export stock in the UK & near-continent, verify HPI/V5C/export paperwork, and coordinate RoRo & container drop-off at Tilbury, Southampton, or Sheerness.",
+      "descFr": "Sourcer des véhicules LHD vérifiés au UK et en Europe, contrôler les dossiers HPI/V5C/export et coordonner l'embarquement RoRo ou conteneur à Tilbury, Southampton ou Sheerness.",
       "reqsEn": [
-        "Background in UK motor trade or fleet remarketing",
-        "Sharp eye for spec, service history & market value",
-        "Bilingual EN/PL a strong plus (not mandatory)"
+        "Experience in UK motor trade or Africa vehicle export",
+        "Strong grasp of LHD export stock & shipping schedules",
+        "English fluent; French or West African languages a plus"
       ],
-      "reqsPl": [
-        "Doświadczenie w brytyjskiej branży motoryzacyjnej",
-        "Znajomość rynku aut używanych, wyposażenia i wycen",
-        "Dwujęzyczność EN/PL mile widziana (niewymagana)"
+      "reqsFr": [
+        "Expérience négoce auto UK ou export vers l'Afrique",
+        "Maîtrise du stock LHD et des plannings maritimes",
+        "Anglais courant ; français ou langues ouest-africaines appréciés"
       ]
     }
   ],
-  "plTeam": [
+  "waTeam": [
     {
-      "id": "pl-customs",
-      "titleEn": "Import & Customs Coordinator (UK–PL)",
-      "titlePl": "Koordynator Importu i Odpraw Celnych (UK–PL)",
-      "regionEn": "Gdańsk / Tri-City (Hybrid)",
-      "regionPl": "Gdańsk / Trójmiasto (Hybrydowo)",
-      "typeEn": "Full-time or B2B",
-      "typePl": "Etat lub B2B",
-      "descEn": "Coordinate T1 transit paperwork, customs agency filings (cło & VAT), AKC-US excise declarations, sworn translations, and Wydział Komunikacji registration packs.",
-      "descPl": "Koordynacja tranzytu T1, współpracy z agencją celną (cło i VAT), deklaracji akcyzowych AKC-US, tłumaczeń przysięgłych i przygotowania rejestracji.",
+      "id": "wa-clearing",
+      "titleEn": "Licensed Customs Clearing Agent (Lagos / Tema / Cotonou)",
+      "titleFr": "Transitaire / Déclarant en Douane Agréé (Lagos / Tema / Cotonou)",
+      "regionEn": "Lagos (Tin Can / PTML) · Tema · Cotonou · Dakar",
+      "regionFr": "Lagos (Tin Can / PTML) · Tema · Cotonou · Dakar",
+      "typeEn": "Per-shipment partner or Full-time",
+      "typeFr": "Partenaire par dossier ou temps plein",
+      "descEn": "Handle NCS / GRA / WAEMU customs declarations, duty & NAC levy assessments, port release, terminal charges, and transparent receipt-backed billing for every client.",
+      "descFr": "Gérer les déclarations en douane (NCS / GRA / UEMOA), droits et taxes, mainlevée portuaire et facturation transparente sur justificatifs officiels.",
       "reqsEn": [
-        "Experience with post-Brexit UK or non-EU vehicle imports",
-        "Familiarity with PUESC, AKC-US & Polish registration law",
-        "Fluent Polish and working English"
+        "Active customs clearing licence at Tin Can/PTML, Tema, or Cotonou",
+        "Proven track record with zero hidden demurrage delays",
+        "Clear digital status updates for overseas & local buyers"
       ],
-      "reqsPl": [
-        "Doświadczenie w imporcie aut spoza UE / po Brexicie",
-        "Znajomość PUESC, AKC-US i procedur rejestracyjnych",
-        "Biegły język polski i komunikatywny angielski"
+      "reqsFr": [
+        "Agrément en douane actif à Tin Can/PTML, Tema ou Cotonou",
+        "Expérience prouvée sans retards ni surestaries cachées",
+        "Suivi numérique clair pour les clients locaux et de la diaspora"
       ]
     },
     {
-      "id": "pl-workshop",
-      "titleEn": "Compliance & Conversion Workshop Technician",
-      "titlePl": "Mechanik ds. Dostosowania i Przeglądów (RHD/LHD)",
-      "regionEn": "Gdańsk Partner Workshop",
-      "regionPl": "Warsztat Partnerski · Gdańsk",
-      "typeEn": "Full-time / Partner Bay",
-      "typePl": "Etat / Współpraca warsztatowa",
-      "descEn": "Prepare landed UK vehicles for Polish roads: EU right-hand-traffic headlamps, mirrors, km/h cluster coding, pre-handover servicing, and optional RHD-to-LHD conversion.",
-      "descPl": "Przygotowanie aut z UK do polskich dróg: reflektory EU, lusterka, kodowanie liczników km/h, serwis startowy oraz opcjonalne przekładki RHD–LHD.",
-      "reqsEn": [
-        "Automotive diagnostics & electrical coding skills",
-        "Knowledge of Polish SKP technical-inspection requirements",
-        "Detail-oriented finish for client handover"
-      ],
-      "reqsPl": [
-        "Umiejętność diagnostyki i kodowania elektroniki",
-        "Znajomość wymogów polskich stacji kontroli pojazdów (SKP)",
-        "Dokładność i wysoka kultura techniczna"
-      ]
-    },
-    {
-      "id": "pl-transport",
-      "titleEn": "Enclosed & Multi-Car Transport Driver (UK ↔ PL)",
-      "titlePl": "Kierowca Lawety / Transportu Zamkniętego (UK ↔ PL)",
-      "regionEn": "UK – Dover/Calais – Gdańsk Corridor",
-      "regionPl": "Korytarz UK – Dover/Calais – Gdańsk",
+      "id": "wa-transport",
+      "titleEn": "Secured Port-to-Door Transport & Handover Specialist",
+      "titleFr": "Chauffeur Transport Sécurisé Port-à-Domicile & Livraison",
+      "regionEn": "Lagos · Abuja · Port Harcourt · Accra · Cotonou",
+      "regionFr": "Lagos · Abuja · Port Harcourt · Accra · Cotonou",
       "typeEn": "Contract / Fleet Partner",
-      "typePl": "Kontrakt / Partner Flotowy",
-      "descEn": "Operate insured single-car enclosed trailers or multi-car transporters between UK inspection hubs and our Gdańsk handover centre with photo check-in/out.",
-      "descPl": "Realizacja ubezpieczonych przewozów aut lawetą otwartą lub zamkniętą na trasie UK–Gdańsk z protokołem fotograficznym załadunku i rozładunku.",
+      "typeFr": "Contrat / Partenaire Flotte",
+      "descEn": "Collect cleared vehicles from port terminals on flatbed carriers, complete arrival photo-verification against the UK report, and deliver safely to the buyer's city.",
+      "descFr": "Récupérer les véhicules dédouanés sur plateau sécurisé, effectuer le contrôle photo à l'arrivée face au rapport UK et livrer jusqu'à la ville de l'acheteur.",
       "reqsEn": [
-        "C+E licence & international CMR / OCP carrier insurance",
-        "Experience with Eurotunnel / ferry crossings & T1 stops",
-        "Careful handling of low-clearance & luxury vehicles"
+        "Insured flatbed / carrier vehicle & verified driver credentials",
+        "Experience on major regional corridors (e.g. Lagos–Abuja, Tema–Kumasi)",
+        "High customer-service standards at key handover"
       ],
-      "reqsPl": [
-        "Prawo jazdy C+E i międzynarodowe ubezpieczenie OCP/CMR",
-        "Doświadczenie w trasach UK–PL oraz procedurach T1",
-        "Ostrożność przy załadunku aut niskich i premium"
+      "reqsFr": [
+        "Camion plateau assuré et références chauffeur vérifiées",
+        "Expérience sur les grands axes (Lagos–Abuja, Tema–Kumasi, Cotonou)",
+        "Sens élevé du service lors de la remise des clés"
+      ]
+    },
+    {
+      "id": "wa-workshop",
+      "titleEn": "Local Pre-Delivery Mechanic & Client Relations Rep",
+      "titleFr": "Mécanicien Pré-Livraison & Conseiller Client Local",
+      "regionEn": "Lagos · Abuja · Accra · Dakar (Partner Bays)",
+      "regionFr": "Lagos · Abuja · Accra · Dakar (Ateliers Partenaires)",
+      "typeEn": "Full-time or Partner Workshop",
+      "typeFr": "Temps plein ou Atelier Partenaire",
+      "descEn": "Perform post-shipping fluid/battery/AC checks after sea transit, coordinate local registration plates, and support buyers and diaspora families in English or French.",
+      "descFr": "Réaliser le contrôle fluides/batterie/clim après traversée maritime, accompagner l'immatriculation locale et conseiller les acheteurs sur place ou de la diaspora en anglais ou français.",
+      "reqsEn": [
+        "Modern diagnostic tools & clean partner workshop bay",
+        "Experience with Toyota, Lexus, Mercedes, BMW & Land Rover",
+        "Transparent communication & written handover checklist"
+      ],
+      "reqsFr": [
+        "Outils de diagnostic modernes et atelier partenaire propre",
+        "Expérience Toyota, Lexus, Mercedes, BMW et Land Rover",
+        "Communication transparente et fiche de livraison écrite"
       ]
     }
   ]
