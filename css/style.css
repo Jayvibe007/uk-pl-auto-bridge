@@ -76,19 +76,19 @@ p{margin:0}
 .btn-dark{background:var(--ink);color:var(--paper)}
 
 /* hero */
-.hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero{position:relative;min-height:min(84vh,710px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
 .hero-media{position:absolute;inset:0;z-index:-2}
 .hero-media img{width:100%;height:100%;object-fit:cover;object-position:62% 50%;transform:scale(1.04);animation:heroZoom 18s var(--ease) forwards}
 @keyframes heroZoom{to{transform:scale(1)}}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(11,14,18,.94) 0%,rgba(11,14,18,.78) 42%,rgba(11,14,18,.25) 75%,rgba(11,14,18,.35) 100%),linear-gradient(0deg,var(--ink) 0%,rgba(11,14,18,0) 30%)}
-.hero-in{padding:120px 0 72px}
+.hero-in{padding:48px 0 42px}
 .eyebrow{display:flex;align-items:center;gap:12px;font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;font-weight:700;color:var(--amber);margin-bottom:18px}
 .eyebrow::before{content:"";width:32px;height:1px;background:var(--amber)}
-.hero h1{font-size:clamp(2.6rem,6.6vw,5.6rem);max-width:14ch;color:var(--paper);font-weight:450}
+.hero h1{font-size:clamp(2.35rem,4.9vw,4.35rem);max-width:15ch;color:var(--paper);font-weight:450}
 .hero h1 em{font-style:italic;color:var(--amber-2);font-weight:400}
-.hero-lead{max-width:54ch;margin-top:26px;font-size:clamp(1rem,1.3vw,1.18rem);color:#d3cdbf}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
-.hero-stats{list-style:none;padding:26px 0 0;margin:52px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;border-top:1px solid var(--line)}
+.hero-lead{max-width:54ch;margin-top:18px;font-size:clamp(1rem,1.3vw,1.18rem);color:#d3cdbf}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:24px}
+.hero-stats{list-style:none;padding:20px 0 0;margin:32px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;border-top:1px solid var(--line)}
 .hero-stats li{display:flex;flex-direction:column;gap:4px}
 .hero-stats strong{font-family:var(--serif);font-size:clamp(1.6rem,2.6vw,2.2rem);font-weight:500;color:var(--paper)}
 .hero-stats span{font-size:.82rem;color:var(--muted)}
